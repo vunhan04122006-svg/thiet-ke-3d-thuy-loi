@@ -1,0 +1,10 @@
+import fs from 'node:fs';
+import vm from 'node:vm';
+const context={window:{}};vm.runInNewContext(fs.readFileSync(new URL('../public/data.js',import.meta.url),'utf8'),context);
+const {products,articles}=context.window.TLU_DATA;
+const q=x=>"'"+String(x).replaceAll("'","''")+"'";
+const sql=['-- Run after schema.sql. The prices are example prices, edit before real sales.','begin;'];
+for(let p of products)sql.push('insert into public.products(id,name,category,price,format,image,file,description,license,active) values ('+[q(p.id),q(p.name),q(p.category),p.price,q(p.format),q(p.image),q(p.file),q(p.description),q(p.license),p.active?'true':'false'].join(',')+') on conflict(id) do nothing;');
+for(let a of articles)sql.push('insert into public.articles(id,type,title,image,excerpt,body,published) values ('+[q(a.id),q(a.type),q(a.title),q(a.image),q(a.excerpt),q(JSON.stringify(a.body))+'::jsonb','true'].join(',')+') on conflict(id) do nothing;');
+sql.push("insert into public.product_files(product_id,object_path) values ('sa-ban-do-thi','sa-ban-do-thi.glb'),('thap-van-phong','thap-van-phong.stl'),('binh-decor','binh-decor.stl') on conflict(product_id) do nothing;","commit;");
+fs.writeFileSync(new URL('../supabase/seed.sql',import.meta.url),sql.join('\n')+'\n');

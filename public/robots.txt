@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /quan-tri.html
+Disallow: /tai-khoan.html
+Disallow: /thanh-toan.html
