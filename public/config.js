@@ -2,7 +2,7 @@
 window.TLU_CONFIG = {
   supabaseUrl: "",
   supabaseAnonKey: "",
-  ga4Id: "",
+  ga4Id: "G-JTJRN8DRFY",
   email: "",
   phone: "",
   zalo: "",
