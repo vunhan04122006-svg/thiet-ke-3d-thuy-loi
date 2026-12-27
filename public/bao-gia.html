@@ -7,11 +7,14 @@
         <meta name="description" content="Gửi yêu cầu báo giá thiết kế, hỗ trợ đồ án hoặc in 3D từ file có sẵn.">
         <meta name="theme-color" content="#10283d">
         <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="modern-site.css?v=2">
+        <link rel="stylesheet" href="chat.css?v=2">
         <link rel="stylesheet" href="fonts.css">
         <script defer src="config.js"></script>
         <script defer src="data.js"></script>
-        <script type="module" src="app.js"></script>
+        <script type="module" src="app.js?v=modern-chat-2"></script>
         <script defer src="nav-home.js"></script>
+        <link rel="stylesheet" href="https://rsms.me/inter/inter.css">
     </head>
     <body>
         <a class="skip" href="#main">Chuyển đến nội dung chính</a>
@@ -76,37 +79,41 @@
                     <img class="" src="assets/Banner-bao-gia-in-3D.png" alt="Báo giá in 3D theo yêu cầu" loading="lazy">
                 </div>
             </section>
-            <section class="section ">
+            <section class="section " id="chon-dich-vu">
                 <div class="wrap">
                     <div class="section-head">
                         <div>
-                            <h2>Loại dịch vụ</h2>
-                            <p>Chọn đúng nhu cầu để nhận được tư vấn phù hợp.</p>
+                            <span class="quote-choice-eyebrow">Yêu cầu báo giá</span>
+                            <h2>Bạn muốn in mô hình nào?</h2>
+                            <p>Chọn một trong ba loại yêu cầu bên dưới để cung cấp thông số phù hợp.</p>
                         </div>
                     </div>
                     <div class="grid three">
                         <article class="card">
-                            <a href="#form-bao-gia"><img class="" src="assets/Sa-ban-doanh-nghiep.png" alt="Sa bàn doanh nghiệp" loading="lazy"></a>
+                            <img src="assets/Sa-ban-doanh-nghiep.png" alt="" loading="lazy">
                             <div class="card-body">
                                 <h3>Sa bàn doanh nghiệp</h3>
-                                <p>Thiết kế và/hoặc in mô hình theo bản vẽ.</p>
-                                <a class="textlink" href="#form-bao-gia">Tìm hiểu thêm →</a>
+                                <p>Sa bàn kiến trúc, quy hoạch, công trình và cảnh quan.</p>
+                                <p class="quote-card-details">Tỷ lệ, kích thước, hạng mục</p>
+                                <button type="button" class="btn" data-quote-service="Thiết kế sa bàn doanh nghiệp" aria-pressed="true" aria-controls="form-bao-gia"><span data-quote-state="" aria-hidden="true">&#10003; Đang chọn</span><span class="quote-service-name">Thiết kế sa bàn doanh nghiệp</span></button>
                             </div>
                         </article>
                         <article class="card">
-                            <a href="#form-bao-gia"><img class="" src="assets/Do-an-sinh-vien.png" alt="Đồ án sinh viên" loading="lazy"></a>
+                            <img src="assets/Do-an-sinh-vien.png" alt="" loading="lazy">
                             <div class="card-body">
-                                <h3>Đồ án sinh viên</h3>
-                                <p>Kiểm tra và hỗ trợ kỹ thuật file.</p>
-                                <a class="textlink" href="#form-bao-gia">Tìm hiểu thêm →</a>
+                                <h3>Mô hình đồ án sinh viên</h3>
+                                <p>Mô hình kiến trúc hoặc công trình phục vụ học tập.</p>
+                                <p class="quote-card-details">Hạn nộp, tỷ lệ, ưu đãi sinh viên</p>
+                                <button type="button" class="btn" data-quote-service="Hỗ trợ đồ án sinh viên" aria-pressed="false" aria-controls="form-bao-gia"><span data-quote-state aria-hidden="true">Chọn loại</span><span class="quote-service-name">Hỗ trợ đồ án sinh viên</span></button>
                             </div>
                         </article>
                         <article class="card">
-                            <a href="#form-bao-gia"><img class="" src="assets/In-mo-hinh-tu-file-san.png" alt="In từ file có sẵn" loading="lazy"></a>
+                            <img src="assets/In-mo-hinh-tu-file-san.png" alt="" loading="lazy">
                             <div class="card-body">
-                                <h3>In từ file có sẵn</h3>
-                                <p>Cung cấp file 3D và thông số in.</p>
-                                <a class="textlink" href="#form-bao-gia">Tìm hiểu thêm →</a>
+                                <h3>In từ file 3D có sẵn</h3>
+                                <p>Mô hình cá nhân, quà tặng hoặc chi tiết kỹ thuật.</p>
+                                <p class="quote-card-details">File, vật liệu và số lượng</p>
+                                <button type="button" class="btn" data-quote-service="In mô hình từ file có sẵn" aria-pressed="false" aria-controls="form-bao-gia"><span data-quote-state aria-hidden="true">Chọn loại</span><span class="quote-service-name">In mô hình từ file có sẵn</span></button>
                             </div>
                         </article>
                     </div>
@@ -122,7 +129,16 @@
                                     <option>Thiết kế sa bàn doanh nghiệp</option>
                                     <option>Hỗ trợ đồ án sinh viên</option>
                                     <option>In mô hình từ file có sẵn</option>
-                                </select></label><label class="field"><span>Đường dẫn file riêng tư (không bắt buộc)</span><input name="file_url" type="url" placeholder="https://..." maxlength="160"></label><label class="field"><span>Kích thước / tỷ lệ</span><input name="scale" type="text" placeholder="Ví dụ 1:100, 200 × 100 mm" maxlength="160"></label><label class="field"><span>Vật liệu dự kiến</span><select name="material" required>
+                                </select></label>
+                            <div class="field">
+                                <label for="quote-file">Tệp mô hình 3D (không bắt buộc)</label>
+                                <input id="quote-file" type="file" accept=".stl,.obj,.3mf,.step,.stp" aria-describedby="quote-file-help">
+                                <small id="quote-file-help">Có thể chọn tệp từ máy. Chức năng gửi tệp chưa được kết nối.</small>
+                                <div>
+                                    <button id="quote-file-clear" type="button" hidden>Bỏ tệp đã chọn</button>
+                                </div>
+                            </div>
+                            <label class="field"><span>Kích thước / tỷ lệ</span><input name="scale" type="text" placeholder="Ví dụ 1:100, 200 × 100 mm" maxlength="160"></label><label class="field"><span>Vật liệu dự kiến</span><select name="material" required>
                                     <option>Chưa xác định</option>
                                     <option>PLA</option>
                                     <option>PETG</option>
@@ -147,6 +163,103 @@
                     </aside>
                 </div>
             </section>
+            <script>
+(() => {
+  const picker = document.querySelector('#quote-file');
+  const clear = document.querySelector('#quote-file-clear');
+  if (!picker?.form || !clear) return;
+  const sync = () => {
+    const selected = Boolean(picker.files?.length);
+    clear.hidden = !selected;
+    picker.setCustomValidity(selected ? 'Chưa thể gửi tệp. Hãy bỏ tệp đã chọn để gửi yêu cầu báo giá.' : '');
+  };
+  picker.addEventListener('change', sync);
+  clear.addEventListener('click', () => {
+    picker.value = '';
+    sync();
+    picker.focus();
+  });
+  picker.form.addEventListener('reset', () => setTimeout(sync, 0));
+  window.addEventListener('pageshow', sync);
+  sync();
+})();
+</script>
+            <section id="cach-tinh-bao-gia" class="section" aria-labelledby="chi-phi-in-title">
+                <div class="wrap">
+                    <header class="quote-cost-heading">
+                        <p class="quote-cost-kicker">Cách tính báo giá</p>
+                        <h2 id="chi-phi-in-title">Chi phí in gồm những gì?</h2>
+                        <p class="quote-cost-intro">Giá được tính riêng theo mô hình, vật liệu và phạm vi hoàn thiện đã thống nhất.</p>
+                    </header>
+                    <ul class="quote-cost-grid">
+                        <li>
+                            <span class="quote-cost-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="m12 3 9 9-9 9-9-9z M12 8l4 4-4 4-4-4z"/>
+                                </svg></span>
+                            <h3>Vật liệu sử dụng</h3>
+                            <p>Khối lượng vật liệu sau khi chuẩn bị file in, loại nhựa hoặc resin.</p>
+                        </li>
+                        <li>
+                            <span class="quote-cost-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <circle cx="12" cy="12" r="9"/>
+                                    <path d="M12 7v5h5"/>
+                                </svg></span>
+                            <h3>Thời gian máy in</h3>
+                            <p>Kích thước, độ dày lớp in, phần đặc và độ phức tạp.</p>
+                        </li>
+                        <li>
+                            <span class="quote-cost-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="m14 6 4 4M4 20l1-5L16 4a2.8 2.8 0 0 1 4 4L9 19l-5 1Z"/>
+                                </svg></span>
+                            <h3>Hoàn thiện mô hình</h3>
+                            <p>Xử lý bề mặt, sơn, ghép khối và các hạng mục bổ sung.</p>
+                        </li>
+                        <li>
+                            <span class="quote-cost-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M4 7l8-4 8 4v10l-8 4-8-4V7Zm0 0 8 4 8-4m-8 4v10m-4-16 8 4"/>
+                                </svg></span>
+                            <h3>Đóng gói &amp; giao nhận</h3>
+                            <p>Kích thước kiện hàng, phương thức và địa điểm nhận.</p>
+                        </li>
+                    </ul>
+                    <p class="quote-cost-note"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M6 3h8l4 4v14H6z M14 3v5h4 M9 11h6 M9 14h6 M9 17h6"/>
+                        </svg><span>Chi phí dựng hoặc sửa file 3D (nếu có) được báo riêng trước khi in.</span></p>
+                </div>
+            </section>
+            <section id="cam-on-bao-gia" class="section" aria-labelledby="cam-on-bao-gia-title">
+                <div class="wrap">
+                    <div class="quote-thanks-copy">
+                        <h2 id="cam-on-bao-gia-title">Cảm ơn bạn đã tin tưởng!</h2>
+                        <p>IN 3D THỦY LỢI sẽ tiếp nhận yêu cầu của bạn, phản hồi sớm và bảo mật thông tin bạn cung cấp.</p>
+                        <div class="quote-thanks-actions">
+                            <a class="btn primary" href="index.html">Về trang chủ</a>
+                            <a class="btn quote-thanks-outline" href="kho-file.html">Khám phá kho File 3D<span aria-hidden="true">&rarr;</span></a>
+                        </div>
+                    </div>
+                    <img src="assets/Banner-bao-gia-in-3D.png" alt="" loading="lazy" decoding="async">
+                </div>
+            </section>
+            <script>
+(() => {
+    const choices = document.querySelectorAll('#chon-dich-vu [data-quote-service]');
+    const field = document.querySelector('#form-bao-gia select[name="service"]');
+    if (!field || !choices.length) return;
+    const sync = () => choices.forEach(button => {
+        const selected = button.dataset.quoteService === field.value;
+        button.setAttribute('aria-pressed', String(selected));
+        button.querySelector('[data-quote-state]').textContent = selected ? '✓ Đang chọn' : 'Chọn loại';
+    });
+    choices.forEach(button => button.addEventListener('click', () => {
+        field.value = button.dataset.quoteService;
+        field.dispatchEvent(new Event('change', { bubbles: true }));
+    }));
+    field.addEventListener('change', sync);
+    field.form.addEventListener('reset', () => setTimeout(sync, 0));
+    window.addEventListener('pageshow', sync);
+    sync();
+})();
+</script>
         </main>
         <footer>
             <div class="wrap footer-grid">

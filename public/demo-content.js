@@ -1,0 +1,45 @@
+export const SAMPLE_ARTICLE={
+ id:'huong-dan-chuan-bi-file-in-3d-do-an-kien-truc',
+ title:'Hướng dẫn chuẩn bị file in 3D đồ án kiến trúc cho sinh viên Thủy Lợi',
+ type:'Kiến thức 3D',author:'3D THỦY LỢI',published:false,
+ image:'Do-an-sinh-vien.png',image_alt:'Sinh viên chuẩn bị mô hình kiến trúc trên bàn làm việc',
+ excerpt:'Một file 3D được chuẩn bị đúng tỷ lệ, hình học và định dạng sẽ giúp quá trình in mô hình đồ án thuận lợi hơn. Hướng dẫn này giúp sinh viên tự rà soát file trước khi gửi yêu cầu in.',
+ seo_title:'Chuẩn bị file in 3D đồ án kiến trúc cho sinh viên',
+ seo_description:'Hướng dẫn chuẩn bị file in 3D đồ án kiến trúc: chọn tỷ lệ, kiểm tra độ dày, sửa lỗi hình học, xuất STL và gửi thông số báo giá.',
+ body:[
+ {type:'h2',text:'Vì sao cần chuẩn bị file in 3D đúng chuẩn?'},
+ {type:'p',text:'Mô hình nhìn đẹp trong SketchUp, Revit hoặc Blender chưa chắc đã có thể in ngay. Phần mềm thiết kế phục vụ trình bày không phải lúc nào cũng kiểm tra độ kín của vật thể, độ dày thành hay khả năng sản xuất. Những lỗi nhỏ trong file có thể khiến mô hình bị mất chi tiết, sai kích thước hoặc phải gia công lại.'},
+ {type:'p',text:'Đối với sinh viên kiến trúc, việc kiểm tra trước khi in giúp chủ động thời gian, giảm chi phí sửa file và bảo đảm mô hình thể hiện đúng ý tưởng đồ án.'},
+ {type:'h2',text:'Bước 1: Xác định tỷ lệ và kích thước mô hình'},
+ {type:'p',text:'Hãy xác định không gian trưng bày, phạm vi công trình và mức độ chi tiết trước khi xuất file. Ví dụ, công trình dài 24 m ở tỷ lệ 1:100 sẽ có chiều dài mô hình 24 cm. Tỷ lệ 1:200 giảm kích thước xuống 12 cm nhưng một số chi tiết nhỏ có thể khó thể hiện hơn.'},
+ {type:'image',src:'Ty-le-sa-ban.png',alt:'Sa bàn khu đô thị thể hiện tỷ lệ công trình, đường và cảnh quan',caption:'Ảnh minh họa sa bàn kiến trúc: chọn tỷ lệ phù hợp trước khi dựng chi tiết.'},
+ {type:'h3',text:'Thống nhất đơn vị đo'},
+ {type:'p',text:'Kiểm tra đơn vị của file nguồn và kích thước sau khi mở bằng phần mềm cắt lớp (slicer). STL thường không lưu thông tin đơn vị, vì vậy cần xác nhận kích thước theo mm và tránh tự động thay đổi tỷ lệ khi nhập file.'},
+ {type:'h2',text:'Bước 2: Kiểm tra hình học và độ dày chi tiết'},
+ {type:'p',text:'Các khối cần in nên là vật thể kín, không có mặt bị thiếu, mặt trùng lặp hoặc bề mặt tự giao nhau. Tường, lan can, cột và các cấu kiện mảnh cần có độ dày phù hợp với công nghệ in, vật liệu và kích thước mô hình. Không có một thông số độ dày duy nhất phù hợp với mọi máy in.'},
+ {type:'image',src:'Kiem-tra-file-truoc-khi-in.png',alt:'File mô hình nhà 3D trên laptop và mô hình kiến trúc minh họa',caption:'Ảnh minh họa: đối chiếu mô hình số với các chi tiết cần thể hiện khi in.'},
+ {type:'h3',text:'Lược giản các chi tiết quá nhỏ'},
+ {type:'p',text:'Ở tỷ lệ nhỏ, thay vì giữ nguyên mọi đường gờ, tay vịn hoặc khung cửa, hãy ưu tiên những chi tiết quan trọng đối với ý tưởng kiến trúc. Có thể tách các bộ phận dễ vỡ thành chi tiết riêng để lắp ráp sau khi in.'},
+ {type:'h2',text:'Bước 3: Xuất đúng định dạng file in 3D'},
+ {type:'p',text:'STL thường dùng để đưa mô hình vào slicer. OBJ phù hợp khi cần giữ thông tin hình học và vật liệu; nếu dùng kèm MTL hoặc texture, hãy đóng gói đầy đủ tệp liên quan. GLB thuận tiện cho trình diễn 3D nhưng vẫn cần kiểm tra trước khi in. Nên giữ một bản file gốc để có thể điều chỉnh khi cần.'},
+ {type:'image',src:'Dinh-dang-file-3D.png',alt:'Mô hình lưới kỹ thuật của ngôi nhà trên màn hình máy tính',caption:'Ảnh minh họa file mô hình số trước khi xuất sang định dạng phục vụ sản xuất.'},
+ {type:'h2',text:'Bước 4: Kiểm tra lần cuối trước khi gửi yêu cầu in'},
+ {type:'list',text:'Đúng tỷ lệ và kích thước mong muốn.\nCác khối kín, không có lỗi mặt hở hoặc mặt trùng.\nCác cấu kiện nhỏ có độ dày phù hợp; đã ghi chú những phần cần tách.\nTên file rõ ràng, có phiên bản và định dạng cần thiết.\nThời hạn nhận mô hình, số lượng và yêu cầu hoàn thiện đã được xác định.'},
+ {type:'h2',text:'Bước 5: Gửi file và nhận tư vấn in mô hình đồ án'},
+ {type:'p',text:'Khi gửi yêu cầu, hãy đính kèm file thiết kế do bạn chuẩn bị, mô tả tỷ lệ, kích thước, vật liệu mong muốn và thời hạn. Nếu chưa chắc công nghệ in nào phù hợp, bạn có thể gửi ảnh phối cảnh hoặc bản vẽ để trao đổi trước. Báo giá cần dựa trên thông số, khối lượng và mức độ hoàn thiện thực tế.'},
+ {type:'link',text:'Gửi yêu cầu báo giá in 3D',href:'/bao-gia.html'},
+ {type:'h2',text:'Kết luận'},
+ {type:'p',text:'Chuẩn bị file in 3D đúng cách giúp sinh viên Thủy Lợi kiểm soát chất lượng mô hình đồ án và tiến độ thực hiện. Hãy kiểm tra tỷ lệ, hình học, độ dày và định dạng trước khi gửi file. Bạn có thể tham khảo thêm các mẫu mô hình 3D và kiến thức kỹ thuật để tự hoàn thiện thiết kế.'},
+ {type:'link',text:'Tham khảo kho file 3D',href:'/kho-file.html'}
+ ]
+};
+export const SAMPLE_MEMBERS=[
+ {id:'TV-001',name:'Nguyễn Minh Anh',email:'minh-anh@example.invalid',role:'member',status:'active',joined:'2026-12-08',group:'Sinh viên kiến trúc'},
+ {id:'TV-002',name:'Trần Đức Huy',email:'duc-huy@example.invalid',role:'member',status:'active',joined:'2026-12-10',group:'Sinh viên kỹ thuật'},
+ {id:'TV-003',name:'Lê Thu Phương',email:'thu-phuong@example.invalid',role:'member',status:'active',joined:'2026-12-12',group:'Khách hàng doanh nghiệp'},
+ {id:'TV-004',name:'Phạm Quang Minh',email:'quang-minh@example.invalid',role:'member',status:'active',joined:'2026-12-15',group:'Khách hàng doanh nghiệp'},
+ {id:'TV-005',name:'Vũ Hoàng Linh',email:'hoang-linh@example.invalid',role:'member',status:'pending',joined:'2026-12-20',group:'Sinh viên kiến trúc'},
+ {id:'TV-006',name:'Đỗ Hải Nam',email:'hai-nam@example.invalid',role:'member',status:'paused',joined:'2026-12-21',group:'Khách mua file 3D'},
+ {id:'TV-007',name:'Bùi Ngọc Hà',email:'ngoc-ha@example.invalid',role:'editor',status:'active',joined:'2026-12-06',group:'Biên tập nội dung'},
+ {id:'TV-008',name:'Nguyễn Khánh An',email:'khanh-an@example.invalid',role:'member',status:'active',joined:'2026-12-25',group:'Khách mua file 3D'}
+];

@@ -7,13 +7,16 @@
         <meta name="description" content="Gửi câu hỏi, phản hồi và yêu cầu tư vấn thiết kế file 3D.">
         <meta name="theme-color" content="#10283d">
         <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="modern-site.css?v=2">
+        <link rel="stylesheet" href="chat.css?v=2">
         <link rel="stylesheet" href="fonts.css">
         <script defer src="config.js"></script>
         <script defer src="data.js"></script>
-        <script type="module" src="app.js"></script>
+        <script type="module" src="app.js?v=modern-chat-2"></script>
         <script defer src="nav-home.js"></script>
+        <link rel="stylesheet" href="https://rsms.me/inter/inter.css">
     </head>
-    <body>
+    <body class="contact-page">
         <a class="skip" href="#main">Chuyển đến nội dung chính</a>
         <header>
             <div class="promo">🎓 Ưu đãi sinh viên: <strong>giảm 30%</strong> cho dịch vụ in 3D đủ điều kiện <a href="do-an.html">Xem ưu đãi →</a>
@@ -67,10 +70,11 @@
                 <div class="wrap split">
                     <div>
                         <span class="eyebrow">LIÊN HỆ</span>
-                        <h1>Trao đổi cùng 3D THỦY LỢI</h1>
+                        <h1>Trao đổi cùng <span style="color: #ffbc85;">3D THỦY LỢI</span></h1>
                         <p>Bạn cần thiết kế sa bàn, hỗ trợ kỹ thuật đồ án hay tư vấn file 3D? Hãy gửi yêu cầu để nhóm phản hồi.</p>
                         <div class="actions">
                             <a class="btn primary" href="#lien-he">Gửi yêu cầu tư vấn</a>
+                            <a class="btn outline" href="tel:03857590302">Gọi hotline</a>
                         </div>
                     </div>
                     <img class="" src="assets/studio.png" alt="Trao đổi cùng 3D THỦY LỢI" loading="lazy">
@@ -78,8 +82,9 @@
             </section>
             <section class="section tinted" id="lien-he">
                 <div class="wrap quote-grid">
-                    <form class="form panel" data-lead="lien-he">
+                    <form class="form panel" data-lead="lien-he" aria-describedby="contact-form-intro">
                         <h2>Gửi yêu cầu liên hệ</h2>
+                        <p id="contact-form-intro">Chọn chủ đề và mô tả nhu cầu để nhóm tư vấn đúng dịch vụ hoặc hỗ trợ file 3D.</p>
                         <p class="form-mode"></p>
                         <div class="grid two">
                             <label class="field"><span>Họ và tên</span><input name="name" type="text" placeholder="Nguyễn Văn A" required maxlength="160"></label><label class="field"><span>Email</span><input name="email" type="email" placeholder="email@example.com" required maxlength="160"></label><label class="field"><span>Điện thoại (không bắt buộc)</span><input name="phone" type="tel" placeholder="Số điện thoại" maxlength="160"></label><label class="field"><span>Chủ đề</span><select name="service" required>
@@ -89,16 +94,31 @@
                                     <option>Khác</option>
                                 </select></label>
                         </div>
-                        <label class="field"><span>Nội dung yêu cầu</span><textarea name="message" rows="5" required maxlength="2000" placeholder="Mô tả nhu cầu, quy mô, thời hạn và thông tin cần tư vấn..."></textarea></label><label class="check"><input type="checkbox" name="consent" required> Tôi đồng ý cho nhóm sử dụng thông tin để phản hồi yêu cầu theo <a href="bao-mat.html">chính sách bảo mật</a>.</label><button class="btn primary" type="submit">Gửi yêu cầu →</button>
+                        <label class="field"><span>Nội dung yêu cầu</span><textarea name="message" rows="5" required maxlength="2000" placeholder="Mô tả nhu cầu, quy mô, thời hạn và thông tin cần tư vấn..."></textarea></label><label class="check"><input type="checkbox" name="consent" required><span>Tôi đồng ý cho nhóm sử dụng thông tin để phản hồi yêu cầu theo <a href="bao-mat.html">chính sách bảo mật</a>.</span></label><button class="btn primary" type="submit">Gửi yêu cầu →</button>
                         <p class="status" role="status"></p>
                     </form>
-                    <aside class="panel">
-                        <h3>Thông tin liên hệ</h3>
-                        <p>3D THỦY LỢI – Dự án học tập của nhóm sinh viên.</p>
-                        <p data-contact="email">Email: chưa cập nhật</p>
-                        <p data-contact="phone">Điện thoại: chưa cập nhật</p>
-                        <p><a href="bao-gia.html" class="textlink">Đến trang báo giá →</a></p>
-                        <p><a href="bao-mat.html" class="textlink">Bảo mật thông tin →</a></p>
+                    <aside class="panel" id="contact-details" aria-labelledby="contact-details-title">
+                        <h2 id="contact-details-title">Thông tin liên hệ</h2>
+                        <p><strong>3D THỦY LỢI</strong><br>Dự án học tập của nhóm sinh viên.</p>
+                        <dl>
+                            <div>
+                                <dt>Hotline</dt>
+                                <dd>
+                                    <a href="tel:03857590302">03857590302</a>
+                                </dd>
+                            </div>
+                            <div>
+                                <dt>Địa chỉ</dt>
+                                <dd>175 Tây Sơn, Đống Đa, Hà Nội</dd>
+                            </div>
+                        </dl>
+                        <p data-contact="email"></p>
+                        <h3>Để nhóm tư vấn sát nhu cầu</h3>
+                        <p>Khi gửi yêu cầu, bạn có thể ghi rõ loại mô hình, kích thước hoặc tỷ lệ dự kiến và thời hạn cần hoàn thành. Nếu cần hỗ trợ file 3D, hãy ghi tên sản phẩm và mô tả vấn đề gặp phải.</p>
+                        <div>
+                            <a href="bao-gia.html" class="btn primary">Đến trang báo giá →</a>
+                            <a href="bao-mat.html" class="textlink">Chính sách bảo mật →</a>
+                        </div>
                     </aside>
                 </div>
             </section>

@@ -6,5 +6,6 @@ window.TLU_CONFIG = {
   email: "",
   phone: "",
   zalo: "",
-  siteUrl: ""
+  siteUrl: "https://thiet-ke-3d-thuy-loi.pages.dev",
+  seoRoutes: false
 };

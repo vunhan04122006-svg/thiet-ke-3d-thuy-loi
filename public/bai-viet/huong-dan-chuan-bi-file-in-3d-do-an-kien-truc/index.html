@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="vi">
+    <head><base href="../../">
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>Chuẩn bị file in 3D đồ án kiến trúc cho sinh viên | 3D THỦY LỢI</title><meta name="description" content="Hướng dẫn sinh viên Thủy Lợi chuẩn bị file in 3D đồ án kiến trúc: chọn tỷ lệ, kiểm tra độ dày, sửa mesh, xuất STL và chọn vật liệu PLA hoặc Resin."><link rel="canonical" href="https://thiet-ke-3d-thuy-loi.pages.dev/bai-viet/huong-dan-chuan-bi-file-in-3d-do-an-kien-truc/"><meta property="og:type" content="article"><meta property="og:title" content="Chuẩn bị file in 3D đồ án kiến trúc cho sinh viên | 3D THỦY LỢI"><meta property="og:description" content="Hướng dẫn sinh viên Thủy Lợi chuẩn bị file in 3D đồ án kiến trúc: chọn tỷ lệ, kiểm tra độ dày, sửa mesh, xuất STL và chọn vật liệu PLA hoặc Resin."><meta property="og:url" content="https://thiet-ke-3d-thuy-loi.pages.dev/bai-viet/huong-dan-chuan-bi-file-in-3d-do-an-kien-truc/"><meta property="og:image" content="https://thiet-ke-3d-thuy-loi.pages.dev/assets/chuan-bi-file-in-3d-do-an-kien-truc.webp"><script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Hướng dẫn chuẩn bị file in 3D đồ án kiến trúc cho sinh viên Thủy Lợi","description":"Hướng dẫn sinh viên Thủy Lợi chuẩn bị file in 3D đồ án kiến trúc: chọn tỷ lệ, kiểm tra độ dày, sửa mesh, xuất STL và chọn vật liệu PLA hoặc Resin.","mainEntityOfPage":"https://thiet-ke-3d-thuy-loi.pages.dev/bai-viet/huong-dan-chuan-bi-file-in-3d-do-an-kien-truc/","image":["https://thiet-ke-3d-thuy-loi.pages.dev/assets/chuan-bi-file-in-3d-do-an-kien-truc.webp"],"author":{"@type":"Organization","name":"3D THỦY LỢI"},"publisher":{"@type":"Organization","name":"3D THỦY LỢI"},"datePublished":"2026-12-27","dateModified":"2026-12-27"}</script>
+        
+        <meta name="theme-color" content="#10283d">
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="modern-site.css?v=2">
+        <link rel="stylesheet" href="chat.css?v=2">
+        <link rel="stylesheet" href="fonts.css">
+        <script defer src="config.js"></script>
+        <script defer src="data.js"></script>
+        <script type="module" src="app.js?v=modern-chat-2"></script>
+        <script defer src="nav-home.js"></script>
+        <link rel="stylesheet" href="cms-v2.css">
+        
+        <link rel="stylesheet" href="https://rsms.me/inter/inter.css">
+    </head>
+    <body>
+        <a class="skip" href="#main">Chuyển đến nội dung chính</a>
+        <header>
+            <div class="promo">🎓 Ưu đãi sinh viên: <strong>giảm 30%</strong> cho dịch vụ in 3D đủ điều kiện <a href="do-an.html">Xem ưu đãi →</a>
+            </div>
+            <div class="wrap nav-shell">
+                <a href="index.html" class="brand"><img class="brand-logo" src="assets/tlu-brand.svg" alt="" aria-hidden="true" width="50" height="52"><span class="brand-text">3D THỦY LỢI<small>THIẾT KẾ & SẢN PHẨM SỐ 3D</small></span></a><button type="button" class="menu-toggle" aria-label="Mở menu" aria-expanded="false">☰</button>
+                <nav id="nav" aria-label="Điều hướng chính">
+                    <a href="index.html">Trang chủ</a><a href="gioi-thieu.html">Giới thiệu</a>
+                    <details>
+                        <summary>Dịch vụ</summary>
+                        <div class="dropdown">
+                            <a href="dich-vu.html">Tất cả dịch vụ</a><a href="sa-ban.html">Sa bàn doanh nghiệp</a><a href="do-an.html">Đồ án sinh viên</a><a href="bao-gia.html">Báo giá in 3D</a>
+                        </div>
+                    </details>
+                    <a href="kho-file.html">File 3D</a>
+                    <details>
+                        <summary>Blog</summary>
+                        <div class="dropdown">
+                            <a href="tin-tuc.html">Tin tức</a><a href="kien-thuc.html">Kiến thức 3D</a>
+                        </div>
+                    </details>
+                    <a href="lien-he.html">Liên hệ</a>
+                </nav>
+                <form class="nav-search" id="nav-search" role="search">
+                    <button type="submit" aria-label="Tìm kiếm"><svg viewBox="0 0 24 24" aria-hidden="true">
+                            <circle cx="10.8" cy="10.8" r="5.8"/>
+                            <path d="m15.2 15.2 4.2 4.2"/>
+                        </svg></button><input id="nav-search-input" type="search" name="q" placeholder="Tìm kiếm..." autocomplete="off" aria-label="Tìm sản phẩm hoặc bài viết">
+                </form>
+                <div class="nav-tools">
+                    <button class="nav-icon nav-favorite" id="nav-favorites" type="button" aria-label="Danh sách yêu thích" aria-expanded="false" title="Yêu thích"><svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M20.3 8.6c0 4.2-5.1 8.4-8.3 10.7C8.8 17 3.7 12.8 3.7 8.6a4.7 4.7 0 0 1 8.3-3 4.7 4.7 0 0 1 8.3 3Z"/>
+                        </svg><span class="nav-count" id="favorite-count" hidden>0</span></button><a href="gio-hang.html" class="nav-icon nav-cart" aria-label="Giỏ hàng" title="Giỏ hàng"><svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M4.5 8.5h15l-1.1 11h-12l-1.9-11Z"/>
+                            <path d="M9 9V6.5a3 3 0 0 1 6 0V9"/>
+                        </svg><span class="nav-count" id="cart-count" hidden="">0</span></a><button class="nav-icon nav-notification" id="nav-notifications" type="button" aria-label="Thông báo" aria-expanded="false" title="Thông báo"><svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M18 8.5a6 6 0 0 0-12 0v4.1c0 1.3-.6 2.6-1.6 3.5l-.6.6h16.4l-.6-.6a4.9 4.9 0 0 1-1.6-3.5V8.5Z"/>
+                            <path d="M10 20h4"/>
+                        </svg><span class="nav-count" id="notification-count" hidden>0</span></button><a href="tai-khoan.html" id="nav-account" class="nav-avatar" aria-label="Tài khoản" title="Tài khoản"><svg viewBox="0 0 24 24" aria-hidden="true">
+                            <circle cx="12" cy="8" r="3.2"/>
+                            <path d="M5.6 19a6.4 6.4 0 0 1 12.8 0"/>
+                        </svg></a>
+                </div>
+            </div>
+        </header>
+        <main id="main" class="article-page">
+            <div class="wrap crumbs">
+                <a href="index.html">Trang chủ</a> / Bài viết
+            </div>
+            <article class="section">
+                <div class="wrap article" id="article-detail" data-seo-rendered="true"><a class="textlink" href="tin-tuc.html">← Tin tức</a><h1>Hướng dẫn chuẩn bị file in 3D đồ án kiến trúc cho sinh viên Thủy Lợi</h1><p class="article-byline">3D THỦY LỢI · 27/12/2026</p><p class="article-excerpt">Chuẩn bị <a href="bai-viet/top-5-sai-lam-khi-in-3d-mo-hinh-do-an/"><strong>file in 3D đồ án kiến trúc</strong></a> đúng cách giúp sinh viên Thủy Lợi tạo mô hình chính xác, bền đẹp và tiết kiệm chi phí. Trong bài viết này, 3D THỦY LỢI tại 175 Tây Sơn, Đống Đa, Hà Nội hướng dẫn cách kiểm tra tỷ lệ, độ dày thành và xuất file trước khi in.</p><a class="article-cover-link" href="bai-viet/quy-trinh-lam-sa-ban-kien-truc-tich-hop-den-led/"><img class="article-cover" src="assets/chuan-bi-file-in-3d-do-an-kien-truc.webp" alt="Mô hình kiến trúc và bản vẽ chuẩn bị file in 3D đồ án kiến trúc"></a><p data-article-block="caption" class="article-cover-caption">Mô hình kiến trúc và bản vẽ trước khi in 3D. Xem thêm <a href="bai-viet/quy-trinh-lam-sa-ban-kien-truc-tich-hop-den-led/">quy trình làm sa bàn kiến trúc tích hợp đèn LED</a>.</p><h2>Vì sao cần chuẩn bị file in 3D đúng chuẩn?</h2><p>Phần mềm dựng hình kiến trúc như SketchUp, Revit hay Rhino được thiết kế để thể hiện hình ảnh, không phải để sản xuất vật thể thật. Một mô hình trông hoàn hảo trên màn hình vẫn có thể chứa mặt hở, tường quá mỏng hoặc các khối chồng lấn khiến máy in không hiểu được. Khi file lỗi, thời gian xử lý kéo dài, chi phí tăng và nguy cơ trễ hạn nộp đồ án rất cao. Chuẩn bị file đúng ngay từ đầu giúp bạn chủ động tiến độ, kiểm soát ngân sách và nhận về mô hình sắc nét đúng như ý tưởng thiết kế.</p><h2>Bước 1: Xác định tỷ lệ và kích thước mô hình</h2><p>Trước khi xuất file, hãy thống nhất tỷ lệ với giảng viên hướng dẫn. Các tỷ lệ phổ biến trong đồ án kiến trúc là 1:100 cho công trình đơn lẻ, 1:200 hoặc 1:500 cho quy hoạch. Sau khi chọn tỷ lệ, bạn cần scale toàn bộ mô hình về đơn vị milimet, vì hầu hết phần mềm cắt lớp (slicer) mặc định làm việc với milimet. Kiểm tra lại kích thước tổng thể để đảm bảo mô hình nằm gọn trong bàn in, nếu vượt quá cần chia mô hình thành nhiều phần ghép.</p><h2>Bước 2: Kiểm tra độ dày và chi tiết nhỏ</h2><h3>Độ dày tối thiểu theo công nghệ in</h3><ul><li>In FDM (nhựa PLA): tường dày tối thiểu 1,2 mm, chi tiết nổi tối thiểu 0,8 mm.</li><li>In Resin (SLA/DLP): tường tối thiểu 0,6 mm, phù hợp lan can, cửa sổ, cây xanh chi tiết.</li><li>Cột và trụ mảnh nên có đường kính từ 1,5 mm trở lên để tránh gãy khi tháo support.</li><li>Chữ nổi, ký hiệu trên sa bàn nên cao tối thiểu 3 mm để đọc rõ.</li></ul><p>Các thông số trên mang tính tham khảo; cần điều chỉnh theo vật liệu, máy in và hình dạng thực tế.</p><h3>Đơn giản hóa chi tiết không cần thiết</h3><p>Ở tỷ lệ 1:200, các chi tiết như tay nắm cửa, khung kính mỏng hay nội thất bên trong gần như không thể hiện được. Hãy xóa bớt hoặc gộp chúng thành khối đơn giản. Việc này vừa giảm thời gian in vừa giúp mô hình trông gọn gàng, chuyên nghiệp hơn khi trình bày trước hội đồng.</p><figure class="article-inline-image"><img src="assets/kiem-tra-ty-le-chi-tiet-mo-hinh-3d.webp" alt="Kiểm tra tỷ lệ và chi tiết file mô hình kiến trúc trên phần mềm 3D trước khi in" loading="lazy"><figcaption>Kiểm tra tỷ lệ và chi tiết mô hình trên phần mềm trước khi in 3D.</figcaption></figure><h2>Bước 3: Xử lý lưới (mesh) và mặt hở</h2><p>Máy in 3D cần mô hình khối kín (watertight). Các lỗi thường gặp gồm mặt bị lật ngược pháp tuyến, cạnh không khép kín, khối giao nhau và mặt phẳng không có độ dày. Bạn có thể dùng các công cụ như Microsoft 3D Builder, Meshmixer hoặc tính năng Solid Inspector trong SketchUp để phát hiện và sửa lỗi. Sau khi sửa, hãy gộp (union) các khối cần in liền thành một vật thể thống nhất để slicer xử lý chính xác.</p><h2>Bước 4: Chia tầng và xuất file đúng định dạng</h2><p>Với công trình nhiều tầng, nên tách từng tầng hoặc tách phần mái để dễ in, dễ sơn và có thể mở ra trình bày mặt bằng bên trong. Đây cũng là cách giúp người xem dễ quan sát không gian trong buổi bảo vệ đồ án.</p><ul><li>Định dạng khuyến nghị: STL hoặc OBJ; với file nhiều màu có thể dùng 3MF.</li><li>Đặt tên file rõ ràng theo cấu trúc: TenSinhVien_TenDoAn_TyLe_Phan.</li><li>Đính kèm ảnh chụp phối cảnh để kỹ thuật viên đối chiếu.</li><li>Ghi chú yêu cầu màu sắc, vật liệu và hạn nhận hàng.</li></ul><h2>Bước 5: Chọn vật liệu và hoàn thiện phù hợp</h2><h3>Nhựa PLA hay Resin?</h3><p>Nhựa PLA có chi phí thấp, phù hợp mô hình khối tích, sa bàn quy hoạch kích thước lớn. Resin cho bề mặt mịn, chi tiết sắc nét, thích hợp mô hình công trình điểm nhấn cần độ tinh xảo cao. Nếu ngân sách hạn chế, bạn có thể kết hợp: in nền và khối phụ bằng PLA, công trình chính bằng Resin.</p><h3>Các bước hoàn thiện sau in</h3><ul><li>Tháo support và chà nhám nhẹ các vị trí tiếp xúc.</li><li>Phun lót trắng mờ để đồng nhất bề mặt.</li><li>Sơn màu theo phương án vật liệu của đồ án.</li><li>Lắp ghép, bố trí cây xanh, người tỷ lệ và đèn LED nếu cần.</li></ul><h2>Mẹo tiết kiệm thời gian mùa nộp đồ án</h2><p>Cuối mỗi học kỳ, lượng đơn in 3D đồ án kiến trúc tăng mạnh. Hãy gửi file sớm ít nhất 5–7 ngày trước hạn nộp, in thử một phần nhỏ để kiểm tra tỷ lệ và màu sắc, đồng thời giữ liên lạc với kỹ thuật viên để chỉnh sửa kịp thời. Đội ngũ 3D THỦY LỢI luôn kiểm tra file miễn phí và tư vấn phương án tối ưu chi phí cho từng sinh viên.</p><h2>Kết luận</h2><p>Chuẩn bị file đúng chuẩn là bước quan trọng nhất quyết định chất lượng mô hình. Chỉ cần nắm vững tỷ lệ, độ dày, xử lý lưới và định dạng xuất file, bạn đã có thể yên tâm giao đồ án cho xưởng in. Hãy mang file của bạn đến 175 Tây Sơn, Đống Đa, Hà Nội hoặc <a href="bao-gia.html">gửi trực tuyến</a> để được 3D THỦY LỢI kiểm tra và báo giá nhanh chóng.</p><div class="actions article-cta"><a href="kho-file.html" class="btn primary">Khám phá kho file</a><a href="bao-gia.html" class="btn secondary">Nhận tư vấn dịch vụ 3D</a></div><!--CMS_ARTICLE_END-->
+                </div>
+            </article>
+            <section class="section ">
+                <div class="wrap">
+                    <div class="section-head">
+                        <div>
+                            <h2>Bài viết khác</h2>
+                            <p></p>
+                        </div>
+                    </div>
+                    <div class="grid three" data-articles="latest">
+                        <article class="card" data-static-article="uu-dai-sinh-vien">
+                            <a href="bai-viet/uu-dai-sinh-vien/index.html"><img src="assets/Banner-ho-tro-do-an.png" alt="Chương trình đồng hành cùng sinh viên" loading="lazy"></a>
+                            <div class="card-body">
+                                <div class="meta">Tin tức</div>
+                                <h3><a href="bai-viet/uu-dai-sinh-vien/index.html">Chương trình đồng hành cùng sinh viên</a></h3>
+                                <p>Ưu đãi dự kiến 30% cho dịch vụ in 3D đồ án và nghiên cứu khoa học.</p>
+                                <a href="bai-viet/uu-dai-sinh-vien/index.html" class="textlink">Đọc bài viết →</a>
+                            </div>
+                        </article>
+                        <article class="card" data-static-article="kho-file-moi">
+                            <a href="bai-viet/kho-file-moi/index.html"><img src="assets/Mau-khu-do-thi.png" alt="Giới thiệu kho file 3D miễn phí và trả phí" loading="lazy"></a>
+                            <div class="card-body">
+                                <div class="meta">Tin tức</div>
+                                <h3><a href="bai-viet/kho-file-moi/index.html">Giới thiệu kho file 3D miễn phí và trả phí</a></h3>
+                                <p>Khám phá những mẫu 3D dùng trong học tập và trình diễn.</p>
+                                <a href="bai-viet/kho-file-moi/index.html" class="textlink">Đọc bài viết →</a>
+                            </div>
+                        </article>
+                        <article class="card" data-static-article="dinh-dang-file">
+                            <a href="bai-viet/dinh-dang-file/index.html"><img src="assets/Dinh-dang-file-3D.png" alt="STL, OBJ và GLB khác nhau như thế nào?" loading="lazy"></a>
+                            <div class="card-body">
+                                <div class="meta">Kiến thức 3D</div>
+                                <h3><a href="bai-viet/dinh-dang-file/index.html">STL, OBJ và GLB khác nhau như thế nào?</a></h3>
+                                <p>Chọn định dạng phù hợp với mục đích thiết kế, trình diễn và in 3D.</p>
+                                <a href="bai-viet/dinh-dang-file/index.html" class="textlink">Đọc bài viết →</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer>
+            <div class="wrap footer-grid">
+                <div>
+                    <a class="brand" href="index.html"><img class="brand-logo" src="assets/tlu-brand.svg" alt="" aria-hidden="true" width="50" height="52"><span class="brand-text">3D THỦY LỢI<small>THIẾT KẾ & SẢN PHẨM SỐ 3D</small></span></a>
+                    <p>Thiết kế file 3D, sa bàn, hỗ trợ kỹ thuật đồ án và in mô hình theo yêu cầu.</p>
+                    <p>Dự án học tập của nhóm sinh viên, không phải website chính thức của nhà trường.</p>
+                </div>
+                <div>
+                    <h3>Dịch vụ</h3>
+                    <a href="sa-ban.html">Sa bàn doanh nghiệp</a><a href="do-an.html">Đồ án sinh viên</a><a href="bao-gia.html">Báo giá in 3D</a><a href="kho-file.html">Kho file 3D</a>
+                </div>
+                <div>
+                    <h3>Hỗ trợ</h3>
+                    <a href="lien-he.html">Liên hệ</a><a href="tin-tuc.html">Tin tức</a><a href="kien-thuc.html">Kiến thức 3D</a><a href="bao-mat.html">Chính sách bảo mật</a><a href="dieu-khoan.html">Điều khoản sử dụng file</a>
+                </div>
+                <div>
+                    <h3>Nhận bản tin</h3>
+                    <p>File mới và kiến thức 3D.</p>
+                    <form data-newsletter>
+                        <label class="sr-only" for="newsletter">Email</label><input id="newsletter" type="email" name="email" placeholder="Email của bạn" required><label class="check"><input type="checkbox" required> Đồng ý nhận bản tin.</label><button class="btn primary small">Đăng ký</button>
+                        <p class="status" role="status"></p>
+                    </form>
+                </div>
+            </div>
+            <div class="wrap footer-bottom">
+                <span>© 2026 3D THỦY LỢI</span><a href="quan-tri.html">Quản trị</a><button type="button" id="consent-settings">Cài đặt đo lường</button>
+            </div>
+        </footer>
+        <div id="cookie-banner" class="cookie" hidden>
+            <div>
+                <strong>Đo lường website</strong>
+                <p>Cho phép GA4 thu thập thông tin tương tác ẩn danh theo cài đặt của bạn.</p>
+                <a href="bao-mat.html">Chính sách bảo mật</a>
+            </div>
+            <div class="actions">
+                <button id="decline-analytics" class="btn secondary">Từ chối</button><button id="accept-analytics" class="btn primary">Đồng ý</button>
+            </div>
+        </div>
+        <div id="toast" role="status" aria-live="polite"></div>
+    </body>
+</html>

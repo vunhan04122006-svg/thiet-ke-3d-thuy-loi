@@ -4,16 +4,20 @@
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width,initial-scale=1">
         <title>Thiết kế file & mô hình 3D | 3D THỦY LỢI</title>
-        <meta name="description" content="Thiết kế file sa bàn doanh nghiệp, hỗ trợ kỹ thuật đồ án sinh viên, kho file 3D miễn phí và trả phí.">
+        <meta name="description" content="Thiết kế file sa bàn doanh nghiệp, hỗ trợ kỹ thuật đồ án sinh viên, kho file STL 3D.">
         <meta name="theme-color" content="#10283d">
         <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="modern-site.css?v=2">
+        <link rel="stylesheet" href="chat.css?v=2">
         <link rel="stylesheet" href="fonts.css">
+        <link rel="stylesheet" href="catalog-v4.css">
         <script defer src="config.js"></script>
         <script defer src="data.js"></script>
-        <script type="module" src="app.js"></script>
+        <script type="module" src="app.js?v=modern-chat-2"></script>
         <script defer src="nav-home.js"></script>
+        <link rel="stylesheet" href="https://rsms.me/inter/inter.css">
     </head>
-    <body>
+    <body class="home-page">
         <a class="skip" href="#main">Chuyển đến nội dung chính</a>
         <header>
             <div class="wrap nav-shell">
@@ -58,31 +62,42 @@
             </div>
         </header>
         <main id="main">
-            <section class="home-hero">
-                <div class="hero-shade"></div>
-                <video class="hero-video" autoplay muted loop playsinline poster="assets/hero.png" aria-hidden="true">
-                    <source src="assets/hero.mp4" type="video/mp4">
-                </video>
-                <div class="wrap hero-content">
-                    <span class="eyebrow">THIẾT KẾ FILE & IN MÔ HÌNH</span>
-                    <h1>Từ bản vẽ đến<br><em>File mô hình 3D</em></h1>
-                    <p>Thiết kế file 3D theo yêu cầu và in mô hình sắc nét – từ file sa bàn kiến trúc đến sản phẩm trưng bày.</p>
-                    <div class="actions">
-                        <a class="btn primary" href="dich-vu.html">Khám phá dịch vụ →</a><a class="btn outline" href="kho-file.html?loai=free">Kho file miễn phí</a>
+            <section class="modern-hero" aria-label="Dịch vụ thiết kế và in 3D">
+                <div class="modern-hero-grid">
+                    <div class="modern-copy">
+                        <span class="eyebrow">THIẾT KẾ FILE &amp; IN MÔ HÌNH</span>
+                        <h1>Từ bản vẽ đến <em>mô hình 3D</em></h1>
+                        <p>Thiết kế file 3D theo yêu cầu và in mô hình sắc nét – từ file sa bàn kiến trúc đến sản phẩm trưng bày.</p>
+                        <div class="actions">
+                            <a class="btn primary" href="dich-vu.html">Khám phá dịch vụ →</a>
+                            <a class="btn outline" href="kho-file.html">Khám phá file 3D</a>
+                        </div>
+                        <a class="hero-link" href="bao-gia.html">Đã có file? Nhận báo giá in 3D →</a>
                     </div>
-                    <a class="hero-link" href="bao-gia.html">Đã có file? Nhận báo giá in 3D →</a>
+                    <figure class="modern-visual">
+                        <img class="hero-brand-mark" src="assets/tlu-catalog-logo.png" alt="" aria-hidden="true" width="570" height="592" style="width: clamp(28px, 4vw, 48px);"><img src="%E1%BA%A2nh%20Hero%20sa%20b%C3%A0n%20ki%E1%BA%BFn%20tr%C3%BAc%20IN%203D%20TH%E1%BB%A6Y%20L%E1%BB%A2I.avif" alt="Sa bàn kiến trúc và mô hình 3D minh họa" fetchpriority="high">
+                        <figcaption>Mô hình sa bàn 3D minh họa</figcaption>
+                    </figure>
                 </div>
-                <span class="hero-caption">MÔ HÌNH SA BÀN 3D MINH HỌA</span><button class="video-toggle" type="button" aria-label="Tạm dừng video">Ⅱ</button>
             </section>
             <div class="shortcut">
                 <div class="wrap grid four">
-                    <a href="sa-ban.html"><span>01</span><div>
+                    <a href="sa-ban.html"><span aria-hidden="true"><svg viewBox="0 0 24 24">
+                                <path d="M3 21h18M5 21V7l7-4 7 4v14M9 10h1m4 0h1M9 14h1m4 0h1M9 18h1m4 0h1"/>
+                            </svg></span><div>
                             <strong>Sa bàn doanh nghiệp</strong><small>Thiết kế file theo bản vẽ</small>
-                        </div><b>→</b></a><a href="do-an.html"><span>02</span><div>
+                        </div><b>→</b></a><a href="do-an.html"><span aria-hidden="true"><svg viewBox="0 0 24 24">
+                                <path d="m2 10 10-5 10 5-10 5-10-5zM6 12v5c4 3 8 3 12 0v-5M22 10v6"/>
+                            </svg></span><div>
                             <strong>Đồ án sinh viên</strong><small>Hỗ trợ kỹ thuật</small>
-                        </div><b>→</b></a><a href="kho-file.html?loai=free"><span>03</span><div>
-                            <strong>File 3D miễn phí</strong><small>Mẫu để thực hành</small>
-                        </div><b>→</b></a><a href="bao-gia.html"><span>04</span><div>
+                        </div><b>→</b></a><a href="kho-file.html"><span aria-hidden="true"><svg viewBox="0 0 24 24">
+                                <path d="m12 3 9 5-9 5-9-5 9-5zM3 8v9l9 5 9-5V8M12 13v9"/>
+                            </svg></span><div>
+                            <strong>Kho file 3D</strong><small>Mẫu thiết kế kỹ thuật số</small>
+                        </div><b>→</b></a><a href="bao-gia.html"><span aria-hidden="true"><svg viewBox="0 0 24 24">
+                                <rect x="4" y="3" width="16" height="18" rx="3"/>
+                                <path d="M8 8h8M8 12h8M8 16h4"/>
+                            </svg></span><div>
                             <strong>Báo giá in 3D</strong><small>Gửi file để báo giá</small>
                         </div><b>→</b></a>
                 </div>
@@ -98,7 +113,7 @@
                     </div>
                     <div class="grid three">
                         <article class="card">
-                            <a href="sa-ban.html"><img class="" src="assets/Banner-sa-ban-so.png" alt="Sa bàn doanh nghiệp" loading="lazy"></a>
+                            <a href="sa-ban.html"><img class="" src="%E1%BA%A2nh%20studio%20IN%203D%20TH%E1%BB%A6Y%20L%E1%BB%A2I.avif" alt="Sa bàn doanh nghiệp" loading="lazy"></a>
                             <div class="card-body">
                                 <h3>Sa bàn doanh nghiệp</h3>
                                 <p>Dựng mô hình số từ bản vẽ kiến trúc, quy hoạch và dự án. Bàn giao file theo yêu cầu.</p>
@@ -106,7 +121,7 @@
                             </div>
                         </article>
                         <article class="card">
-                            <a href="do-an.html"><img class="" src="assets/Banner-ho-tro-do-an.png" alt="Hỗ trợ đồ án sinh viên" loading="lazy"></a>
+                            <a href="do-an.html"><img class="" src="%E1%BA%A2nh%20studio%20IN%203D%20TH%E1%BB%A6Y%20L%E1%BB%A2I%20(1).avif" alt="Hỗ trợ đồ án sinh viên" loading="lazy"></a>
                             <div class="card-body">
                                 <h3>Hỗ trợ đồ án sinh viên</h3>
                                 <p>Tư vấn, rà soát và hỗ trợ kỹ thuật dựng file; sinh viên tự chịu trách nhiệm học thuật.</p>
@@ -114,7 +129,7 @@
                             </div>
                         </article>
                         <article class="card">
-                            <a href="bao-gia.html"><img class="" src="assets/Banner-bao-gia-in-3D.png" alt="In 3D theo yêu cầu" loading="lazy"></a>
+                            <a href="bao-gia.html"><img class="" src="%E1%BA%A2nh%20studio%20IN%203D%20TH%E1%BB%A6Y%20L%E1%BB%A2I%20(2).avif" alt="In 3D theo yêu cầu" loading="lazy"></a>
                             <div class="card-body">
                                 <h3>In 3D theo yêu cầu</h3>
                                 <p>Đã có file? Gửi thông số để được tư vấn vật liệu, tỷ lệ và báo giá in.</p>
@@ -132,68 +147,104 @@
                         <p>Hỗ trợ sinh viên hiện thực hóa ý tưởng. Điều kiện áp dụng cần được xác nhận khi báo giá.</p>
                         <a class="btn primary" href="do-an.html">Xem điều kiện ưu đãi →</a>
                     </div>
-                    <img class="" src="assets/Banner-ho-tro-do-an.png" alt="Minh họa đồ án sinh viên" loading="lazy">
-                </div>
-            </section>
-            <section class="free-files-showcase section">
-                <div class="wrap">
-                    <div class="section-head">
-                        <div>
-                            <span class="free-files-eyebrow">TẢI VỀ MIỄN PHÍ</span>
-                            <h2>Kho file 3D miễn phí</h2>
-                            <p>Các mẫu thiết kế 3D thực hành, có thể tải xuống ngay.</p>
-                        </div>
-                    </div>
-                    <div class="grid three" data-products="free"></div>
-                    <div class="center">
-                        <a class="btn secondary" href="kho-file.html?loai=free">Xem tất cả file miễn phí →</a>
+                    <div style="position: relative; min-width: 0;">
+                        <img src="a4ced9_c0147dc6ca604ec49ae9d863ff75be8b~mv2.avif" alt="Minh họa đồ án sinh viên" loading="lazy" style="display: block;">
+                        <img src="assets/tlu-catalog-logo.png" alt="" aria-hidden="true" width="570" height="592" loading="lazy" style="position: absolute; top: clamp(10px, 2vw, 23px); left: clamp(10px, 2vw, 23px); width: clamp(28px, 4vw, 48px); height: auto; aspect-ratio: auto; border-radius: 0; object-fit: contain; pointer-events: none;">
                     </div>
                 </div>
             </section>
-            <section class="section tinted">
+            <section class="section catalog-home">
                 <div class="wrap">
                     <div class="section-head">
                         <div>
-                            <h2>File 3D chọn lọc</h2>
-                            <p>Mô hình kỹ thuật số nâng cao, có thông tin định dạng và quyền sử dụng.</p>
+                            <h2>Khám phá kho file 3D</h2>
+                            <p>Mẫu thiết kế kỹ thuật số của 3D THỦY LỢI. Chọn file phù hợp để sáng tạo và thực hành in 3D.</p>
                         </div>
+                        <a class="btn secondary" href="kho-file.html">Xem tất cả file →</a>
                     </div>
-                    <div class="grid three" data-products="paid"></div>
-                    <div class="center">
-                        <a class="btn secondary" href="kho-file.html?loai=paid">Khám phá file trả phí →</a>
+                    <div class="catalog-category-list" aria-label="Danh mục file 3D">
+                        <a class="catalog-chip" href="kho-file.html?danh-muc=%C4%90%C3%A8n#danh-muc">Đèn</a><a class="catalog-chip" href="kho-file.html?danh-muc=M%C3%B3c%20kh%C3%B3a#danh-muc">Móc khóa</a><a class="catalog-chip" href="kho-file.html?danh-muc=Khay%20%2F%20h%E1%BB%99p#danh-muc">Khay / hộp</a><a class="catalog-chip" href="kho-file.html?danh-muc=Hoa%203D#danh-muc">Hoa 3D</a><a class="catalog-chip" href="kho-file.html?danh-muc=B%C3%ACnh%20hoa#danh-muc">Bình hoa</a><a class="catalog-chip" href="kho-file.html?danh-muc=Nh%C3%A2n%20v%E1%BA%ADt%203D#danh-muc">Nhân vật 3D</a>
                     </div>
-                </div>
-            </section>
-            <section class="section ">
-                <div class="wrap">
-                    <div class="section-head">
-                        <div>
-                            <h2>Quy trình làm việc</h2>
-                            <p>Từ tiếp nhận yêu cầu đến nghiệm thu file.</p>
-                        </div>
+                    <div class="catalog-product-grid" data-products="featured">
+                        <article class="card product-card catalog-product" data-static-product="tlu-den-1">
+                            <a class="catalog-product-media" href="san-pham.html?id=tlu-den-1"><img src="assets/tlu-den-1.jpg" alt="Chụp đèn Spiral — mô hình STL của 3D THỦY LỢI" loading="lazy"></a>
+                            <div class="card-body">
+                                <div class="meta">
+                                    <span>Đèn</span><span class="catalog-format">STL</span>
+                                </div>
+                                <h3><a href="san-pham.html?id=tlu-den-1">Chụp đèn Spiral</a></h3>
+                                <p>File thiết kế 3D kỹ thuật số</p>
+                                <div class="catalog-product-bottom">
+                                    <span class="price catalog-free">Miễn phí</span><a href="san-pham.html?id=tlu-den-1" class="btn secondary">Xem &amp; tải file</a>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="card product-card catalog-product" data-static-product="tlu-moc-khoa-2">
+                            <a class="catalog-product-media" href="san-pham.html?id=tlu-moc-khoa-2"><img src="assets/tlu-moc-khoa-2.jpg" alt="Móc khóa Tổ Ong — mô hình STL của 3D THỦY LỢI" loading="lazy"></a>
+                            <div class="card-body">
+                                <div class="meta">
+                                    <span>Móc khóa</span><span class="catalog-format">STL</span>
+                                </div>
+                                <h3><a href="san-pham.html?id=tlu-moc-khoa-2">Móc khóa Tổ Ong</a></h3>
+                                <p>File thiết kế 3D kỹ thuật số</p>
+                                <div class="catalog-product-bottom">
+                                    <span class="price">29.000 ₫</span><button type="button" class="btn secondary" data-add="tlu-moc-khoa-2">Thêm vào giỏ</button>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="card product-card catalog-product" data-static-product="tlu-khay-hop-3">
+                            <a class="catalog-product-media" href="san-pham.html?id=tlu-khay-hop-3"><img src="assets/tlu-khay-hop-3.jpg" alt="Khay Hoa Tám Cánh — mô hình STL của 3D THỦY LỢI" loading="lazy"></a>
+                            <div class="card-body">
+                                <div class="meta">
+                                    <span>Khay / hộp</span><span class="catalog-format">STL</span>
+                                </div>
+                                <h3><a href="san-pham.html?id=tlu-khay-hop-3">Khay Hoa Tám Cánh</a></h3>
+                                <p>File thiết kế 3D kỹ thuật số</p>
+                                <div class="catalog-product-bottom">
+                                    <span class="price">39.000 ₫</span><button type="button" class="btn secondary" data-add="tlu-khay-hop-3">Thêm vào giỏ</button>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="card product-card catalog-product" data-static-product="tlu-hoa-3d-1">
+                            <a class="catalog-product-media" href="san-pham.html?id=tlu-hoa-3d-1"><img src="assets/tlu-hoa-3d-1.jpg" alt="Hoa Mai 3D — mô hình STL của 3D THỦY LỢI" loading="lazy"></a>
+                            <div class="card-body">
+                                <div class="meta">
+                                    <span>Hoa 3D</span><span class="catalog-format">STL</span>
+                                </div>
+                                <h3><a href="san-pham.html?id=tlu-hoa-3d-1">Hoa Mai 3D</a></h3>
+                                <p>File thiết kế 3D kỹ thuật số</p>
+                                <div class="catalog-product-bottom">
+                                    <span class="price catalog-free">Miễn phí</span><a href="san-pham.html?id=tlu-hoa-3d-1" class="btn secondary">Xem &amp; tải file</a>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="card product-card catalog-product" data-static-product="tlu-binh-hoa-2">
+                            <a class="catalog-product-media" href="san-pham.html?id=tlu-binh-hoa-2"><img src="assets/tlu-binh-hoa-2.jpg" alt="Bình Gợn Sóng — mô hình STL của 3D THỦY LỢI" loading="lazy"></a>
+                            <div class="card-body">
+                                <div class="meta">
+                                    <span>Bình hoa</span><span class="catalog-format">STL</span>
+                                </div>
+                                <h3><a href="san-pham.html?id=tlu-binh-hoa-2">Bình Gợn Sóng</a></h3>
+                                <p>File thiết kế 3D kỹ thuật số</p>
+                                <div class="catalog-product-bottom">
+                                    <span class="price">29.000 ₫</span><button type="button" class="btn secondary" data-add="tlu-binh-hoa-2">Thêm vào giỏ</button>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="card product-card catalog-product" data-static-product="tlu-nhan-vat-3">
+                            <a class="catalog-product-media" href="san-pham.html?id=tlu-nhan-vat-3"><img src="assets/tlu-nhan-vat-3.jpg" alt="Mèo Mimi — mô hình STL của 3D THỦY LỢI" loading="lazy"></a>
+                            <div class="card-body">
+                                <div class="meta">
+                                    <span>Nhân vật 3D</span><span class="catalog-format">STL</span>
+                                </div>
+                                <h3><a href="san-pham.html?id=tlu-nhan-vat-3">Mèo Mimi</a></h3>
+                                <p>File thiết kế 3D kỹ thuật số</p>
+                                <div class="catalog-product-bottom">
+                                    <span class="price">39.000 ₫</span><button type="button" class="btn secondary" data-add="tlu-nhan-vat-3">Thêm vào giỏ</button>
+                                </div>
+                            </div>
+                        </article>
                     </div>
-                    <ol class="steps">
-                        <li>
-                            <span>1</span>
-                            <h3>Gửi yêu cầu</h3>
-                            <p>Chọn dịch vụ, cung cấp bản vẽ và thông số.</p>
-                        </li>
-                        <li>
-                            <span>2</span>
-                            <h3>Tư vấn & báo giá</h3>
-                            <p>Thống nhất phạm vi và tiến độ.</p>
-                        </li>
-                        <li>
-                            <span>3</span>
-                            <h3>Thiết kế & duyệt</h3>
-                            <p>Trao đổi phương án và điều chỉnh.</p>
-                        </li>
-                        <li>
-                            <span>4</span>
-                            <h3>Bàn giao</h3>
-                            <p>Nhận file theo định dạng đã thống nhất.</p>
-                        </li>
-                    </ol>
                 </div>
             </section>
             <div class="wrap privacy-wrap">
@@ -203,7 +254,7 @@
                         <h2>Cam kết bảo mật<br><em>file thiết kế</em></h2>
                         <p>Mọi file thiết kế bạn gửi đều được lưu trữ an toàn, chỉ sử dụng cho mục đích in ấn và không chia sẻ cho bên thứ ba.</p>
                         <div class="privacy-visual">
-                            <img src="assets/privacy-lock.svg" alt="Ổ khóa bảo mật và chìa khóa số phát sáng trên nền dữ liệu xanh" loading="lazy">
+                            <img src="eb9601_7c784611c5034626b40566be4758b3a3~mv2.avif" alt="Ổ khóa bảo mật và chìa khóa số phát sáng trên nền dữ liệu xanh" loading="lazy">
                         </div>
                     </div>
                     <div class="privacy-aside">
@@ -242,7 +293,44 @@
                             <p>Cập nhật kiến thức và thông báo mới nhất.</p>
                         </div>
                     </div>
-                    <div class="grid three" data-articles="latest" id="home-articles"></div>
+                    <div class="grid three" data-articles="latest" id="home-articles">
+                        <article class="card" data-static-article="quy-trinh-lam-sa-ban-kien-truc-tich-hop-den-led">
+                            <a href="bai-viet/quy-trinh-lam-sa-ban-kien-truc-tich-hop-den-led/index.html"><img src="assets/sa-ban-kien-truc-den-led-khu-do-thi.jpg" alt="Sa bàn kiến trúc khu đô thị tích hợp hệ thống đèn LED chiếu sáng" loading="lazy"></a>
+                            <div class="card-body">
+                                <div class="meta">Kiến thức 3D</div>
+                                <h3><a href="bai-viet/quy-trinh-lam-sa-ban-kien-truc-tich-hop-den-led/index.html">Quy trình làm sa bàn kiến trúc tỷ lệ 1:50, 1:100, 1:200 tích hợp đèn LED</a></h3>
+                                <p>Khám phá quy trình làm sa bàn kiến trúc tỷ lệ 1:50, 1:100, 1:200 tích hợp đèn LED: chọn tỷ lệ, tối ưu file, in 3D, hoàn thiện và lắp đèn.</p>
+                                <a href="bai-viet/quy-trinh-lam-sa-ban-kien-truc-tich-hop-den-led/index.html" class="textlink">Đọc bài viết →</a>
+                            </div>
+                        </article>
+                        <article class="card" data-static-article="uu-dai-sinh-vien">
+                            <a href="bai-viet/uu-dai-sinh-vien/index.html"><img src="assets/Banner-ho-tro-do-an.png" alt="Chương trình đồng hành cùng sinh viên" loading="lazy"></a>
+                            <div class="card-body">
+                                <div class="meta">Tin tức</div>
+                                <h3><a href="bai-viet/uu-dai-sinh-vien/index.html">Chương trình đồng hành cùng sinh viên</a></h3>
+                                <p>Ưu đãi dự kiến 30% cho dịch vụ in 3D đồ án và nghiên cứu khoa học.</p>
+                                <a href="bai-viet/uu-dai-sinh-vien/index.html" class="textlink">Đọc bài viết →</a>
+                            </div>
+                        </article>
+                        <article class="card" data-static-article="kho-file-moi">
+                            <a href="bai-viet/kho-file-moi/index.html"><img src="assets/Mau-khu-do-thi.png" alt="Giới thiệu kho file 3D miễn phí và trả phí" loading="lazy"></a>
+                            <div class="card-body">
+                                <div class="meta">Tin tức</div>
+                                <h3><a href="bai-viet/kho-file-moi/index.html">Giới thiệu kho file 3D miễn phí và trả phí</a></h3>
+                                <p>Khám phá những mẫu 3D dùng trong học tập và trình diễn.</p>
+                                <a href="bai-viet/kho-file-moi/index.html" class="textlink">Đọc bài viết →</a>
+                            </div>
+                        </article>
+                        <article class="card" data-static-article="dinh-dang-file">
+                            <a href="bai-viet/dinh-dang-file/index.html"><img src="assets/Dinh-dang-file-3D.png" alt="STL, OBJ và GLB khác nhau như thế nào?" loading="lazy"></a>
+                            <div class="card-body">
+                                <div class="meta">Kiến thức 3D</div>
+                                <h3><a href="bai-viet/dinh-dang-file/index.html">STL, OBJ và GLB khác nhau như thế nào?</a></h3>
+                                <p>Chọn định dạng phù hợp với mục đích thiết kế, trình diễn và in 3D.</p>
+                                <a href="bai-viet/dinh-dang-file/index.html" class="textlink">Đọc bài viết →</a>
+                            </div>
+                        </article>
+                    </div>
                     <div class="center">
                         <button class="btn secondary" id="show-all-articles" type="button" aria-controls="home-articles" aria-expanded="false">Xem tất cả bài viết →</button>
                     </div>
@@ -280,7 +368,7 @@
                     </div>
                 </div>
             </section>
-            <section class="cta">
+            <section class="cta" id="home-quote">
                 <div class="wrap cta-inner">
                     <div>
                         <h2>Sẵn sàng biến ý tưởng thành file 3D?</h2>

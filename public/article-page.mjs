@@ -1,0 +1,7 @@
+import {articleMarkup,seoHead,escapeHTML as e} from './article-shared.js';
+export function renderArticlePage(template,a,origin,projectUrl='',baseHref='/'){
+ const markup=articleMarkup(a,projectUrl);
+ const body=baseHref==='/'?markup:markup.replace(/(\s(?:href|src)=")\/(?!\/)/g,'$1');
+ return template.replace('<head>',()=>'<head><base href="'+e(baseHref)+'">').replace(/<meta\s+name="description"\s+content="[^"]*"\s*>/i,'').replace(/<title>[\s\S]*?<\/title>/i,()=>seoHead(a,origin,projectUrl)).replace(/<meta\s+name="robots"\s+content="noindex,follow"\s*>/i,'').replace(/<div class="wrap article" id="article-detail"[^>]*>[\s\S]*?<!--CMS_ARTICLE_END-->/,()=>'<div class="wrap article" id="article-detail" data-seo-rendered="true">'+body+'<!--CMS_ARTICLE_END-->');
+}
+export function sitemapXml(origin,posts){const routes=['/','/gioi-thieu.html','/dich-vu.html','/sa-ban.html','/do-an.html','/bao-gia.html','/kho-file.html','/kien-thuc.html','/tin-tuc.html','/lien-he.html','/bao-mat.html','/dieu-khoan.html'];const rows=[...routes.map(path=>({path})),...posts.filter(a=>a.published!==false&&/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(a.id)).map(a=>({path:'/bai-viet/'+a.id+'/',last:a.updated_at||a.published_at}))];return '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+rows.map(r=>'<url><loc>'+e(new URL(r.path,origin).href)+'</loc>'+(r.last&&Number.isFinite(Date.parse(r.last))?'<lastmod>'+new Date(r.last).toISOString()+'</lastmod>':'')+'</url>').join('')+'</urlset>';}

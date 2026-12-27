@@ -1,4 +1,10 @@
+# Bản nâng cấp 27/12/2026
+
+Xem HUONG-DAN-CAP-NHAT.md trước khi sử dụng. Không chạy scripts/build.mjs để tránh mất các sửa đổi Pinegrow. CSDL thật chưa được kết nối.
+
 # 3D THỦY LỢI — Mã nguồn website
+
+**Kho file mới:** xem [HUONG-DAN-KHO-FILE-3D.md](HUONG-DAN-KHO-FILE-3D.md) để biết cách sử dụng 30 mẫu STL và nhập vào Supabase khi cần. Không đưa `private-models/` lên website.
 
 Bản dựng lại website Wix của nhóm, tập trung vào thiết kế và bàn giao file 3D kỹ thuật số. Giao diện xanh navy – cam, có 18 trang HTML, thư viện file miễn phí/trả phí, dịch vụ doanh nghiệp/sinh viên, báo giá, tin tức, kiến thức, thành viên, bản tin, giỏ hàng và quản trị.
 

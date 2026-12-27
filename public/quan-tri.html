@@ -8,11 +8,18 @@
         <meta name="robots" content="noindex,nofollow">
         <meta name="theme-color" content="#10283d">
         <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="modern-site.css?v=2">
+        <link rel="stylesheet" href="chat.css?v=2">
         <link rel="stylesheet" href="fonts.css">
         <script defer src="config.js"></script>
         <script defer src="data.js"></script>
-        <script type="module" src="app.js"></script>
+        <script type="module" src="app.js?v=modern-chat-2"></script>
         <script defer src="nav-home.js"></script>
+        <link rel="stylesheet" href="cms-v2.css">
+        <link rel="stylesheet" href="service-workflow.css">
+        <link rel="stylesheet" href="admin-v3.css">
+        <meta name="robots" content="noindex,follow">
+        <link rel="stylesheet" href="https://rsms.me/inter/inter.css">
     </head>
     <body>
         <a class="skip" href="#main">Chuyển đến nội dung chính</a>
@@ -67,7 +74,43 @@
             <section class="section">
                 <div class="wrap">
                     <h1>Quản trị website</h1>
-                    <div id="admin-view"></div>
+                    <div id="admin-view">
+                        <div class="notice">Khu vực dành riêng cho tài khoản được cấp quyền quản trị.</div>
+                        <a href="tai-khoan.html?mode=admin&amp;next=quan-tri.html" class="btn primary">Đăng nhập quản trị</a>
+                        <section class="panel" style="margin-top:24px">
+                            <h2>Quản lý website</h2>
+                            <div class="grid three">
+                                <div>
+                                    <h3>Bài viết SEO</h3>
+                                    <p>Soạn bài, ảnh, tiêu đề, mô tả và xuất bản.</p>
+                                </div>
+                                <div>
+                                    <h3>Sản phẩm 3D</h3>
+                                    <p>Quản lý ảnh, mô tả, file, giá và danh mục.</p>
+                                </div>
+                                <div>
+                                    <h3>Yêu cầu dịch vụ</h3>
+                                    <p>Tiếp nhận, gửi báo giá và cập nhật tiến độ.</p>
+                                </div>
+                                <div>
+                                    <h3>Đơn mua file</h3>
+                                    <p>Xác nhận đơn và cấp quyền tải sau khi duyệt.</p>
+                                </div>
+                                <div>
+                                    <h3>Hộp thư &amp; chatbot</h3>
+                                    <p>Tiếp nhận hội thoại, trả lời khách hàng và cài đặt câu trả lời tự động.</p>
+                                </div>
+                                <div>
+                                    <h3>Thành viên</h3>
+                                    <p>Quản lý khách hàng và quyền truy cập.</p>
+                                </div>
+                                <div>
+                                    <h3>Bản tin</h3>
+                                    <p>Quản lý người đăng ký nhận thông tin.</p>
+                                </div>
+                            </div>
+                        </section>
+                    </div>
                 </div>
             </section>
         </main>

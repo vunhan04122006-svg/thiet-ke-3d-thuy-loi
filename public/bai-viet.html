@@ -7,11 +7,16 @@
         <meta name="description" content="Đọc bài viết và kiến thức về thiết kế 3D.">
         <meta name="theme-color" content="#10283d">
         <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="modern-site.css?v=2">
+        <link rel="stylesheet" href="chat.css?v=2">
         <link rel="stylesheet" href="fonts.css">
         <script defer src="config.js"></script>
         <script defer src="data.js"></script>
-        <script type="module" src="app.js?v=article-drafts-1"></script>
+        <script type="module" src="app.js?v=modern-chat-2"></script>
         <script defer src="nav-home.js"></script>
+        <link rel="stylesheet" href="cms-v2.css">
+        <meta name="robots" content="noindex,follow">
+        <link rel="stylesheet" href="https://rsms.me/inter/inter.css">
     </head>
     <body>
         <a class="skip" href="#main">Chuyển đến nội dung chính</a>
@@ -59,48 +64,41 @@
                 </div>
             </div>
         </header>
-        <main id="main">
+        <main id="main" class="article-page">
             <div class="wrap crumbs">
                 <a href="index.html">Trang chủ</a> / Bài viết
             </div>
             <article class="section">
-                <div class="wrap article" id="article-detail">
-                    <div data-article-drafts>
-                        <header class="draft-news-heading">
-                            <span>TIN TỨC &amp; HƯỚNG DẪN</span>
-                            <h1>Tin tức mới nhất về in 3D</h1>
-                            <p>Cập nhật xu hướng, mẹo và hướng dẫn từ Mô Hình 3D.</p>
-                        </header>
-                        <div class="draft-post-grid">
-                            <article class="draft-post">
-                                <div class="draft-post-image">Ảnh bài viết 1</div>
-                                <div class="draft-post-body">
-                                    <span>BÀI VIẾT 1 · CHƯA CÓ NỘI DUNG</span>
-                                    <h2>Tiêu đề bài viết 1</h2>
-                                    <p>Thêm mô tả ngắn cho bài viết tại đây.</p>
-                                </div>
-                            </article>
-                            <article class="draft-post">
-                                <div class="draft-post-image">Ảnh bài viết 2</div>
-                                <div class="draft-post-body">
-                                    <span>BÀI VIẾT 2 · CHƯA CÓ NỘI DUNG</span>
-                                    <h2>Tiêu đề bài viết 2</h2>
-                                    <p>Thêm mô tả ngắn cho bài viết tại đây.</p>
-                                </div>
-                            </article>
-                            <article class="draft-post">
-                                <div class="draft-post-image">Ảnh bài viết 3</div>
-                                <div class="draft-post-body">
-                                    <span>BÀI VIẾT 3 · CHƯA CÓ NỘI DUNG</span>
-                                    <h2>Tiêu đề bài viết 3</h2>
-                                    <p>Thêm mô tả ngắn cho bài viết tại đây.</p>
-                                </div>
-                            </article>
-                        </div>
+                <div class="wrap article" id="article-detail" data-default-id="chuan-bi-do-an" data-seo-rendered="false">
+                    <a class="textlink" href="kien-thuc.html">← Kiến thức 3D</a>
+                    <h1>Chuẩn bị file 3D cho đồ án sinh viên</h1>
+                    <p class="article-byline">3D THỦY LỢI</p>
+                    <p class="article-excerpt">Một checklist để sinh viên tự kiểm soát tiến độ và chất lượng file.</p>
+                    <img class="article-cover" src="assets/Chuan-bi-do-an.png" alt="Chuẩn bị file 3D cho đồ án sinh viên">
+                    <h2>1. Chuẩn bị bản vẽ và các chi tiết</h2>
+                    <p>Chuẩn bị bản vẽ, ý tưởng và danh sách chi tiết do bạn tự thiết kế; đặt tên thành phần rõ ràng.</p>
+                    <h2>2. Kiểm tra tỷ lệ, định dạng và tiến độ</h2>
+                    <p>Kiểm tra phiên bản file, tỷ lệ, định dạng và hạn nộp. Tách những phần cần kiểm tra kỹ thuật.</p>
+                    <figure class="article-inline-image">
+                        <img src="assets/Ty-le-sa-ban.png" alt="Mô hình minh họa tỷ lệ sa bàn kiến trúc" loading="lazy">
+                        <figcaption>Kiểm tra tỷ lệ mô hình trước khi xuất file.</figcaption>
+                    </figure>
+                    <h3>Checklist trước khi gửi file</h3>
+                    <ul>
+                        <li>Thống nhất kích thước và đơn vị đo.</li>
+                        <li>Kiểm tra mặt hở và chi tiết nhỏ.</li>
+                        <li>Chọn định dạng phù hợp với công nghệ in.</li>
+                        <li>Gửi yêu cầu kèm thời hạn dự kiến.</li>
+                    </ul>
+                    <h2>3. Trao đổi yêu cầu hỗ trợ kỹ thuật</h2>
+                    <p>Nhóm cung cấp hỗ trợ kỹ thuật và hướng dẫn, sinh viên chịu trách nhiệm nội dung học thuật và tự trình bày đồ án.</p>
+                    <div class="actions article-cta">
+                        <a href="kho-file.html" class="btn primary">Khám phá kho file</a>
+                        <a href="bao-gia.html" class="btn secondary">Nhận tư vấn dịch vụ 3D</a>
                     </div>
+                    <!--CMS_ARTICLE_END-->
                 </div>
             </article>
-            <style>#article-detail:has([data-article-drafts]) { max-width: 1200px; } .draft-news-heading { position: static; padding: 40px 32px; background: #edf2f5; border: 0; box-shadow: none; } .draft-news-heading>span { font-size: 12px; letter-spacing: .16em; color: #b95112; } .draft-news-heading h1 { font-size: clamp(30px,4.4vw,52px); line-height: 1.18; letter-spacing: -.03em; color: #0b2538; margin: 18px 0; } .draft-news-heading p { font-size: 17px; line-height: 1.6; color: #617080; margin: 0; } .draft-post-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 22px; margin: 30px 0; } .draft-post { min-width: 0; overflow: hidden; border: 1px solid #dfe6ec; border-radius: 14px; background: #fff; box-shadow: 0 6px 20px #10283d0a; } .draft-post-image { display: grid; place-items: center; height: 170px; background: #f0f4f7; color: #71818e; font-size: 14px; border-bottom: 1px dashed #cad6de; } .draft-post-body { padding: 22px; } .draft-post-body>span { font-size: 10px; letter-spacing: .06em; color: #8a642f; } .draft-post-body h2 { font-size: 20px; line-height: 1.4; margin: 12px 0 9px; color: #10283d; } .draft-post-body p { font-size: 14px; line-height: 1.6; color: #667786; margin: 0; } @media (max-width:700px){ .draft-news-heading {  padding: 28px 20px; }  .draft-news-heading p {  font-size: 15px; }  .draft-post-grid {  grid-template-columns: 1fr;  gap: 16px; }  .draft-post-image {  height: 160px; } } #main>article:has([data-article-drafts]) { padding: 32px 0 48px; background: #f7f9fb; } #article-detail:has([data-article-drafts]) { box-sizing: border-box; width: calc(100% - 40px); max-width: 1100px; margin: 0 auto; padding: 0; } #article-detail .draft-news-heading { position: relative; top: auto; z-index: auto; padding: 38px 36px; border-radius: 14px; text-align: left; background: #edf2f5; } #article-detail .draft-news-heading h1 { max-width: 850px; margin: 14px 0 16px; font-size: clamp(29px,4vw,46px); line-height: 1.2; } #article-detail .draft-news-heading p { margin: 0; font-size: 16px; line-height: 1.6; } #article-detail .draft-post-grid { gap: 22px; margin: 28px 0 0; align-items: stretch; } #article-detail .draft-post { display: flex; flex-direction: column; box-shadow: 0 6px 20px rgba(16,40,61,.06); } #article-detail .draft-post-image { height: auto; aspect-ratio: 16/9; flex: none; } #article-detail .draft-post-body { padding: 22px; flex: 1; } #article-detail .draft-post-body h2 { font-size: 20px; line-height: 1.35; margin: 12px 0 10px; } #article-detail .draft-post-body p { font-size: 14px; line-height: 1.65; margin: 0; } @media (max-width:700px){ #main>article:has([data-article-drafts]) {  padding: 20px 0 34px; }  #article-detail:has([data-article-drafts]) {  width: calc(100% - 28px); }  #article-detail .draft-news-heading {  padding: 28px 22px; }  #article-detail .draft-news-heading p {  font-size: 14px; }  #article-detail .draft-post-grid {  gap: 18px;  margin-top: 20px;  grid-template-columns: 1fr; } }</style>
             <section class="section ">
                 <div class="wrap">
                     <div class="section-head">
@@ -109,7 +107,35 @@
                             <p></p>
                         </div>
                     </div>
-                    <div class="grid three" data-articles="latest"></div>
+                    <div class="grid three" data-articles="latest">
+                        <article class="card" data-static-article="uu-dai-sinh-vien">
+                            <a href="bai-viet/uu-dai-sinh-vien/index.html"><img src="assets/Banner-ho-tro-do-an.png" alt="Chương trình đồng hành cùng sinh viên" loading="lazy"></a>
+                            <div class="card-body">
+                                <div class="meta">Tin tức</div>
+                                <h3><a href="bai-viet/uu-dai-sinh-vien/index.html">Chương trình đồng hành cùng sinh viên</a></h3>
+                                <p>Ưu đãi dự kiến 30% cho dịch vụ in 3D đồ án và nghiên cứu khoa học.</p>
+                                <a href="bai-viet/uu-dai-sinh-vien/index.html" class="textlink">Đọc bài viết →</a>
+                            </div>
+                        </article>
+                        <article class="card" data-static-article="kho-file-moi">
+                            <a href="bai-viet/kho-file-moi/index.html"><img src="assets/Mau-khu-do-thi.png" alt="Giới thiệu kho file 3D miễn phí và trả phí" loading="lazy"></a>
+                            <div class="card-body">
+                                <div class="meta">Tin tức</div>
+                                <h3><a href="bai-viet/kho-file-moi/index.html">Giới thiệu kho file 3D miễn phí và trả phí</a></h3>
+                                <p>Khám phá những mẫu 3D dùng trong học tập và trình diễn.</p>
+                                <a href="bai-viet/kho-file-moi/index.html" class="textlink">Đọc bài viết →</a>
+                            </div>
+                        </article>
+                        <article class="card" data-static-article="dinh-dang-file">
+                            <a href="bai-viet/dinh-dang-file/index.html"><img src="assets/Dinh-dang-file-3D.png" alt="STL, OBJ và GLB khác nhau như thế nào?" loading="lazy"></a>
+                            <div class="card-body">
+                                <div class="meta">Kiến thức 3D</div>
+                                <h3><a href="bai-viet/dinh-dang-file/index.html">STL, OBJ và GLB khác nhau như thế nào?</a></h3>
+                                <p>Chọn định dạng phù hợp với mục đích thiết kế, trình diễn và in 3D.</p>
+                                <a href="bai-viet/dinh-dang-file/index.html" class="textlink">Đọc bài viết →</a>
+                            </div>
+                        </article>
+                    </div>
                 </div>
             </section>
         </main>

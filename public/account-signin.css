@@ -1,0 +1,42 @@
+/* Account sign-in workspace — scoped to signed-out account pages only. */
+#main>.section:has(#account-view .login-shell){padding-block:clamp(22px,4vw,55px) clamp(45px,6vw,76px);background:linear-gradient(180deg,#f7f9fa,#fff)}
+#main>.section>.wrap.narrow:has(#account-view .login-shell){width:min(1080px,calc(100% - 2 * var(--content-gutter,24px)));max-width:1080px}
+#account-view .login-shell{min-height:475px;display:grid;grid-template-columns:minmax(0,.93fr) minmax(0,1.07fr);border:1px solid #e0e8ec;border-radius:23px;overflow:hidden;background:#fff;box-shadow:0 17px 54px #14314612}
+#account-view .login-visual{position:relative;min-width:0;min-height:100%;isolation:isolate;overflow:hidden;background:#10283c;color:#fff}
+#account-view .login-visual img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%;z-index:-2}
+#account-view .login-visual:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#0b2639f5 0%,#10293ae8 23%,#10293a80 51%,#10293a0c 80%,#10293ac4 100%)}
+#account-view .login-visual-copy{position:relative;min-height:100%;display:flex;flex-direction:column;align-items:flex-start;padding:clamp(25px,3.6vw,43px)}
+#account-view .login-visual h2{font-size:clamp(1.85rem,3.1vw,2.65rem);line-height:1.12;letter-spacing:-.04em;max-width:14ch;color:#fff;margin:18px 0 12px}
+#account-view .login-visual p{font-size:.92rem;line-height:1.6;color:#e1eaf0;max-width:33ch}
+#account-view .login-visual .login-brand{display:inline-flex;align-items:center;gap:8px;font-size:.84rem;font-weight:720;letter-spacing:.06em;color:white}
+#account-view .login-brand img{position:static;width:32px;height:32px;object-fit:contain;z-index:auto;padding:3px;border-radius:6px;background:#fff}
+#account-view .login-visual-caption{margin-top:auto;font-size:.75rem;line-height:1.4;color:#fff}
+#account-view .login-content{min-width:0;padding:clamp(25px,3.7vw,48px);display:flex;flex-direction:column;justify-content:center}
+#account-view .login-heading{margin:0 0 19px;text-align:left;max-width:none}
+#account-view .login-heading h1{font-size:clamp(1.85rem,3.35vw,2.7rem);letter-spacing:-.045em;line-height:1.13;margin:0 0 7px;max-width:20ch;color:#132d41}
+#account-view .login-heading p{font-size:.94rem;line-height:1.5;color:#657888;margin:0}
+#account-view .login-switch{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;padding:5px;border-radius:13px;background:#eef2f5;border:1px solid #e8edf0;margin:0 0 19px;max-width:none}
+#account-view .login-switch .account-role{display:flex;flex-direction:row;align-items:center;justify-content:center;gap:7px;text-align:center;min-height:46px;padding:9px 10px;min-width:0;background:transparent;border:1px solid transparent;border-radius:9px;color:#5c7080;box-shadow:none;cursor:pointer;transition:background .15s,color .15s}
+#account-view .login-switch .account-role strong{font-size:clamp(.76rem,1.4vw,.93rem);white-space:normal;line-height:1.3;font-weight:650;letter-spacing:0}
+#account-view .login-switch .role-icon{display:grid;place-items:center;background:transparent;color:inherit;width:20px;height:20px;flex:0 0 20px;margin:0;border-radius:0}
+#account-view .login-switch .role-icon svg{width:19px;height:19px;stroke:currentColor;stroke-width:1.8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+#account-view .login-switch .account-role.active{background:#fff;color:#a2470a;border:1px solid #e9d9ca;box-shadow:0 2px 6px #132d410e}
+#account-view .login-switch .account-role:hover:not(.active){background:#f9fbfc;color:#15364a}
+#account-view .login-context{display:grid;gap:4px;margin:0 0 18px}
+#account-view .login-context strong{font-size:1.08rem;line-height:1.3;color:#173347}
+#account-view .login-context p{font-size:.88rem;line-height:1.5;color:#627684;margin:0}
+#account-view .login-content .login-form-area{margin:0;max-width:none;padding:0;background:transparent;border:0;box-shadow:none}
+#account-view .login-form-area .stack{gap:13px}
+#account-view .login-form-area h2{font-size:1.18rem;letter-spacing:-.02em;margin:0 0 2px}
+#account-view .login-form-area .field{font-size:.88rem;font-weight:600;gap:5px}
+#account-view .login-form-area .field input{padding:12px 13px;border:1px solid #d9e2e8;border-radius:9px;font-weight:400;min-height:44px}
+#account-view .login-form-area .btn.primary{width:100%;justify-content:center;padding:13px 10px;font-size:.94rem;border-radius:10px;min-height:48px}
+#account-view .login-demo-note{display:flex;gap:9px;align-items:flex-start;padding:13px;background:#f5f8fa;border:1px solid #e3eaf0;border-radius:10px;margin:0 0 14px;font-size:.81rem;color:#526b7d;line-height:1.5}
+#account-view .login-demo-note svg{width:18px;height:18px;margin-top:1px;flex:0 0 18px;stroke:#647b8b;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+#account-view .login-demo-note strong{display:block;color:#304b5d;font-size:.83rem;margin-bottom:2px}
+#account-view .login-foot{display:flex;justify-content:space-between;align-items:center;gap:8px 16px;border-top:1px solid #edf1f3;margin-top:22px;padding-top:14px;font-size:.78rem;color:#657987;flex-wrap:wrap;line-height:1.35}
+#account-view .login-foot a{color:#9b490f;text-decoration:none;font-weight:600}
+#account-view .login-foot a:hover{text-decoration:underline}
+#account-view .login-content .account-links{font-size:.83rem}
+@media(max-width:760px){#main>.section:has(#account-view .login-shell){padding-block:18px 40px}#account-view .login-shell{grid-template-columns:minmax(0,1fr);min-height:0;max-width:530px;margin:0 auto;border-radius:17px}#account-view .login-visual{display:none}#account-view .login-content{padding:clamp(17px,4.2vw,30px)}#account-view .login-heading h1{font-size:clamp(1.75rem,5vw,2.3rem)}#account-view .login-switch .account-role strong{font-size:.85rem}#account-view .login-switch .role-icon{width:18px;height:18px;flex-basis:18px}#account-view .login-foot{margin-top:16px}}
+@media(max-width:360px){#account-view .login-switch .account-role{gap:4px;padding:8px 5px}#account-view .login-switch .account-role strong{font-size:.75rem}}

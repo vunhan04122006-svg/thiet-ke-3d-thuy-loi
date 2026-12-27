@@ -1,0 +1,2 @@
+import {backend,fetchArticles,origin} from './_article-data.mjs';import {sitemapXml} from '../public/article-page.mjs';
+export async function onRequestGet(context){const {env}=context;if(!backend(env))return context.next();try{const rows=await fetchArticles(env,{select:'id,published,updated_at,published_at',order:'updated_at.desc',limit:'1000'});return new Response(sitemapXml(origin(env),rows),{headers:{'Content-Type':'application/xml; charset=utf-8','Cache-Control':'public,max-age=60'}});}catch{return new Response('Sitemap tạm thời không khả dụng',{status:503});}}

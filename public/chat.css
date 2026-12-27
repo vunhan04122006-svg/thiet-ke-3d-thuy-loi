@@ -1,0 +1,101 @@
+/* Shared customer widget + admin inbox. */
+.tlu-chat-widget{position:fixed;bottom:22px;right:22px;z-index:90;font-family:var(--font-site,Inter,"Segoe UI",sans-serif);font-size:14px;color:#173347}
+.tlu-chat-widget button,.chat-inbox button,.chat-admin-tabs button{font:inherit;cursor:pointer}
+.chat-launch{display:flex;align-items:center;gap:10px;min-height:54px;border:0;border-radius:28px;padding:13px 20px;background:#102d40;color:#fff;font-weight:650!important;box-shadow:0 7px 28px #0c263c40}
+.chat-launch svg{width:25px;height:25px}.chat-launch:hover{background:#19445b}.chat-launch i{width:9px;height:9px;border-radius:50%;background:#ff8b24}
+.chat-window{width:min(390px,calc(100vw - 28px));max-height:min(660px,calc(100dvh - 105px));position:absolute;bottom:68px;right:0;display:flex;flex-direction:column;overflow:hidden;border:1px solid #dce6ec;background:#fff;border-radius:21px;box-shadow:0 14px 70px #102c4150}
+.chat-window[hidden]{display:none!important}
+.chat-top{background:linear-gradient(120deg,#0f2a3e,#1c4357);color:white;display:flex;align-items:center;gap:12px;padding:16px 18px;flex:none}
+.chat-logo{background:white;border-radius:13px;padding:5px;width:43px;height:43px;flex:none}.chat-logo img{height:100%;width:100%;object-fit:contain}
+.chat-top strong{display:block;font-size:15px;letter-spacing:.02em}.chat-top small{color:#d3e2e9;font-size:11px;display:block;line-height:1.45}
+.chat-close{margin-left:auto;border:0;background:#ffffff14;color:#fff;border-radius:10px;font-size:25px!important;width:34px;height:34px;line-height:1}
+.chat-intro{padding:15px 16px 8px;background:#fff;flex:none}.chat-intro strong{font-size:14px;line-height:1.4}.chat-intro p{color:#657988;font-size:12px;line-height:1.45;margin:5px 0 9px}
+.chat-chips{display:flex;flex-wrap:wrap;gap:6px}.chat-chips button,.chat-actions button,.chat-actions a{border:1px solid #dce6ec;border-radius:18px;color:#21475b;background:#f8fafb;padding:6px 10px;font-size:12px;line-height:1.4;font-weight:600}
+.chat-chips button:hover,.chat-actions button:hover{background:#fff0e2;border-color:#efad71}
+.chat-state{padding:8px 16px;background:#fef3e7;color:#80521b;line-height:1.3;font-size:12px;flex:none}
+.chat-log{flex:1;min-height:68px;max-height:350px;overflow:auto;display:flex;flex-direction:column;gap:13px;padding:15px 15px 17px;background:#f4f7fa;overscroll-behavior:contain}
+.chat-msg{display:flex;align-items:flex-start;flex-direction:column;gap:4px}.chat-msg.own{align-items:flex-end}.chat-msg-meta{font-size:10px;color:#667d8b}.chat-bubble{padding:10px 13px;border-radius:3px 15px 15px 15px;background:#fff;border:1px solid #e3eaf0;white-space:pre-wrap;overflow-wrap:anywhere;max-width:91%;line-height:1.5;font-size:13px;color:#203646}
+.chat-msg.own .chat-bubble{color:#fff;background:#174057;border-color:#174057;border-radius:15px 3px 15px 15px}.chat-bubble a{display:block;color:#9c4409;text-decoration:underline;font-weight:650;margin-top:7px}.chat-empty-note{font-size:13px;color:#6a7b88;padding:18px;text-align:center}
+.chat-actions{display:flex;justify-content:flex-start;gap:8px;padding:8px 13px 0;background:#fff;flex:none}.chat-actions button{border-color:#e9a26a;color:#a34d10;background:#fff3e7}
+.chat-form{display:flex;align-items:center;gap:8px;padding:10px 13px;background:#fff;flex:none}.chat-form textarea{width:100%;flex:1;min-width:0;resize:none;background:#f6f8fa;border:1px solid #e0e8ed;border-radius:11px;padding:11px;font-size:13px;color:#173347;line-height:1.4}
+.chat-form button{border:0;background:#ed801f;color:#132e3f;display:grid;place-items:center;width:43px;height:43px;border-radius:11px;flex:none}.chat-form button svg{width:21px;height:21px}
+.chat-foot{display:flex;justify-content:space-between;gap:8px;color:#6c7d89;font-size:10px;padding:0 15px 11px;line-height:1.4;flex:none}.chat-foot a{text-decoration:underline;white-space:nowrap}
+body:has(#cookie-banner:not([hidden])) .tlu-chat-widget{bottom:155px}
+@media(max-width:600px){.tlu-chat-widget{right:13px;bottom:13px}.chat-launch{padding:13px;border-radius:50%;min-height:52px;width:52px;height:52px;justify-content:center}.chat-launch span{display:none}.chat-window{bottom:61px;max-height:min(610px,calc(100dvh - 88px));width:min(390px,calc(100vw - 26px))}.chat-intro{padding:10px 13px 7px}.chat-top{padding:12px 13px}.chat-log{min-height:58px}.chat-foot{font-size:10px}body:has(#cookie-banner:not([hidden])) .tlu-chat-widget{bottom:205px}body:has(#cookie-banner:not([hidden])) .chat-window{max-height:calc(100dvh - 285px)}}
+.chat-admin-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 18px}
+.chat-admin-metrics>div{border:1px solid #e0e8eb;border-radius:13px;background:white;padding:17px 19px;display:grid;gap:7px}
+.chat-admin-metrics span{color:#607487;font-size:12px}.chat-admin-metrics strong{font-size:29px;line-height:1.2;color:#132d42}
+.chat-admin-tabs{display:flex;gap:8px;margin:0 0 10px}.chat-admin-tabs button{border:1px solid #dce7eb;padding:10px 15px;border-radius:8px;background:#fff;color:#294658;font-weight:600}
+.chat-admin-tabs button[aria-pressed=true]{color:#fff;background:#0f6371;border-color:#0f6371}
+.chat-admin-note{font-size:12px;color:#64798a;padding:8px 0 15px}
+.chat-inbox{min-height:550px;background:white;border:1px solid #dfe7ed;border-radius:15px;display:grid;grid-template-columns:minmax(190px,.8fr) minmax(0,2fr);overflow:hidden}
+.chat-inbox-list{border-right:1px solid #e2e9ef;overflow:auto;min-height:0}
+.chat-inbox-tools{display:grid;gap:9px;padding:13px;background:#fff;border-bottom:1px solid #e8eef1}
+.chat-inbox-tools input,.chat-inbox-tools select,.chat-faq-card :is(input:not([type=checkbox]),select,textarea),.chat-admin-form textarea{width:100%;min-width:0;border:1px solid #dde6ec;border-radius:8px;padding:10px;font:inherit;background:#fff;color:#253e50}
+.chat-thread{display:grid;grid-template-columns:38px minmax(0,1fr);width:100%;gap:9px;align-items:center;border:0;border-bottom:1px solid #eef2f4;padding:13px;text-align:left;background:white;color:#234052}
+.chat-thread:hover{background:#f3f7f8}.chat-thread.active{background:#eaf4f5;border-left:3px solid #1a7380;padding-left:10px}
+.chat-thread-avatar{border-radius:50%;width:36px;height:36px;display:grid;place-items:center;background:#dce9ef;color:#325a6b;font-weight:700}
+.chat-thread strong,.chat-thread small{display:block;text-overflow:ellipsis;white-space:nowrap;overflow:hidden}.chat-thread strong{font-size:13px}.chat-thread small{color:#6d7c87;font-size:11px;margin:2px 0 4px}
+.chat-status{font-style:normal;display:inline-block;border-radius:20px;background:#e7eef3;color:#517183;padding:3px 7px;font-size:10px;line-height:1.3;font-weight:600}.chat-status.waiting{background:#fff0dc;color:#95500e}.chat-status.open{background:#e4f3e9;color:#2d7548}.chat-status.closed{background:#eef1f4;color:#637281}
+.chat-inbox-detail{min-width:0;display:flex;flex-direction:column;height:550px}
+.chat-detail-top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 16px;border-bottom:1px solid #e3eaf0}.chat-detail-top strong{display:block}.chat-detail-top small{display:block;margin-top:4px}.chat-detail-actions{display:flex;gap:7px;flex-wrap:wrap}
+.admin-chat-log{max-height:none;flex:1;padding:18px 20px;min-height:180px}
+.chat-center{display:grid;place-items:center;height:100%}
+.chat-takeover{padding:8px 14px;font-size:11px;border-top:1px solid #e4eaf0;color:#547180;background:#f8fafb}
+.chat-admin-form{padding:12px;display:flex;align-items:flex-end;gap:9px}.chat-admin-form textarea{resize:vertical;flex:1;line-height:1.5}.chat-admin-form button{display:flex;gap:6px;align-items:center;white-space:nowrap}.chat-admin-form button svg{width:17px;height:17px}
+.chat-faq-head{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:5px 0 14px}.chat-faq-head h3{margin:0 0 5px}.chat-faq-head p{font-size:12px;color:#63798b;margin:0}
+.chat-faq-card{display:grid;gap:13px;background:white;border:1px solid #e0e8ed;padding:20px;margin-bottom:12px;border-radius:13px}.chat-faq-card label{display:grid;gap:6px;font-size:12px;font-weight:650;color:#314d60}.chat-faq-card input,.chat-faq-card textarea{font-weight:400}.chat-faq-line{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:14px}.chat-faq-card .chat-faq-enabled{display:flex;align-items:center;gap:7px;white-space:nowrap}
+@media(max-width:800px){.chat-inbox{grid-template-columns:1fr}.chat-inbox-list{max-height:260px;border-right:0;border-bottom:1px solid #e2e9ef}.chat-inbox-detail{height:520px}.chat-admin-metrics>div{padding:12px}.chat-admin-metrics strong{font-size:23px}.chat-detail-top{flex-wrap:wrap}.chat-faq-line{grid-template-columns:1fr}.chat-admin-form{align-items:stretch;flex-wrap:wrap}.chat-admin-form textarea{flex-basis:100%}.chat-faq-head{align-items:flex-start;flex-wrap:wrap}}
+
+/* Compact customer-only chat window; the admin inbox is unchanged. */
+.tlu-chat-widget .chat-window{width:min(340px,calc(100vw - 28px));max-height:min(545px,calc(100dvh - 105px));border-radius:17px}
+.tlu-chat-widget .chat-top{padding:12px 13px;gap:9px}
+.tlu-chat-widget .chat-logo{width:36px;height:36px;padding:4px;border-radius:10px}
+.tlu-chat-widget .chat-top strong{font-size:14px}
+.tlu-chat-widget .chat-top small{font-size:11px}
+.tlu-chat-widget .chat-close{width:32px;height:32px;font-size:23px!important}
+.tlu-chat-widget .chat-intro{padding:11px 12px 7px}
+.tlu-chat-widget .chat-intro strong{font-size:13px}
+.tlu-chat-widget .chat-intro p{margin:4px 0 7px}
+.tlu-chat-widget .chat-chips{gap:5px}
+.tlu-chat-widget .chat-chips button,.tlu-chat-widget .chat-actions button,.tlu-chat-widget .chat-actions a{padding:5px 8px;font-size:11.5px}
+.tlu-chat-widget .chat-state{padding:6px 12px}
+.tlu-chat-widget .chat-log{min-height:56px;max-height:270px;gap:10px;padding:10px 11px 12px}
+.tlu-chat-widget .chat-empty-note{padding:12px}
+.tlu-chat-widget .chat-bubble{padding:8px 10px}
+.tlu-chat-widget .chat-actions{padding:7px 11px 0;gap:6px}
+.tlu-chat-widget .chat-form{padding:8px 11px;gap:7px}
+.tlu-chat-widget .chat-form textarea{padding:9px 10px}
+.tlu-chat-widget .chat-form button{width:40px;height:40px}
+.tlu-chat-widget .chat-foot{padding:0 12px 8px;gap:6px}
+body:has(#cookie-banner:not([hidden])) .tlu-chat-widget .chat-window{max-height:min(545px,calc(100dvh - 238px))}
+@media(max-width:600px){.tlu-chat-widget .chat-window{width:min(340px,calc(100vw - 26px));max-height:min(530px,calc(100dvh - 88px))}.tlu-chat-widget .chat-log{max-height:245px}body:has(#cookie-banner:not([hidden])) .tlu-chat-widget .chat-window{max-height:calc(100dvh - 285px)}}
+
+
+/* Icon-only orange launcher + further compact customer chat; admin styles untouched. */
+.tlu-chat-widget .chat-launch{width:52px;height:52px;min-height:52px;padding:0;border-radius:50%;justify-content:center;background:#e36b0d;color:#fff;box-shadow:0 5px 18px #c45b254d;border:1px solid #d85f08;gap:0}
+.tlu-chat-widget .chat-launch:hover{background:#ce5e09;transform:translateY(-2px)}
+.tlu-chat-widget .chat-launch span{display:none}
+.tlu-chat-widget .chat-launch svg{width:25px;height:25px;stroke-width:2}
+.tlu-chat-widget .chat-window{width:min(302px,calc(100vw - 26px));max-height:min(475px,calc(100dvh - 91px));bottom:62px;border-radius:15px}
+.tlu-chat-widget .chat-top{padding:9px 11px;gap:8px}
+.tlu-chat-widget .chat-logo{width:32px;height:32px;padding:4px;border-radius:9px}
+.tlu-chat-widget .chat-top strong{font-size:13px}
+.tlu-chat-widget .chat-top small{font-size:10px;line-height:1.3}
+.tlu-chat-widget .chat-close{width:30px;height:30px;font-size:22px!important;flex:none}
+.tlu-chat-widget .chat-intro{padding:9px 10px 6px}
+.tlu-chat-widget .chat-intro strong{font-size:12.5px}
+.tlu-chat-widget .chat-intro p{font-size:11.5px;margin:3px 0 6px}
+.tlu-chat-widget .chat-chips{gap:4px}
+.tlu-chat-widget .chat-chips button,.tlu-chat-widget .chat-actions button,.tlu-chat-widget .chat-actions a{padding:4px 7px;font-size:11px}
+.tlu-chat-widget .chat-state{padding:5px 10px;font-size:11px}
+.tlu-chat-widget .chat-log{min-height:49px;max-height:220px;padding:8px 9px 10px;gap:9px}
+.tlu-chat-widget .chat-empty-note{padding:8px;font-size:12px}
+.tlu-chat-widget .chat-bubble{padding:7px 9px;font-size:12px}
+.tlu-chat-widget .chat-actions{padding:6px 9px 0;gap:5px}
+.tlu-chat-widget .chat-form{padding:7px 9px;gap:6px}
+.tlu-chat-widget .chat-form textarea{padding:8px 9px;font-size:12px}
+.tlu-chat-widget .chat-form button{width:38px;height:38px}
+.tlu-chat-widget .chat-foot{padding:0 10px 7px;font-size:9.5px}
+body:has(#cookie-banner:not([hidden])) .tlu-chat-widget .chat-window{max-height:min(475px,calc(100dvh - 230px))}
+@media(max-width:600px){.tlu-chat-widget .chat-window{width:min(302px,calc(100vw - 26px));max-height:min(465px,calc(100dvh - 82px));bottom:60px}.tlu-chat-widget .chat-log{max-height:200px}body:has(#cookie-banner:not([hidden])) .tlu-chat-widget .chat-window{max-height:calc(100dvh - 275px)}}

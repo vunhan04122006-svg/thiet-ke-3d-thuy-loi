@@ -7,11 +7,18 @@
         <meta name="description" content="Đăng ký, đăng nhập, quản lý yêu cầu và tải file đã được duyệt.">
         <meta name="theme-color" content="#10283d">
         <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="modern-site.css?v=2">
+        <link rel="stylesheet" href="chat.css?v=2">
         <link rel="stylesheet" href="fonts.css">
         <script defer src="config.js"></script>
         <script defer src="data.js"></script>
-        <script type="module" src="app.js"></script>
+        <script type="module" src="app.js?v=modern-chat-2"></script>
         <script defer src="nav-home.js"></script>
+        <link rel="stylesheet" href="cms-v2.css">
+        <link rel="stylesheet" href="service-workflow.css">
+        <link rel="stylesheet" href="account-signin.css?v=1">
+        <meta name="robots" content="noindex,follow">
+        <link rel="stylesheet" href="https://rsms.me/inter/inter.css">
     </head>
     <body>
         <a class="skip" href="#main">Chuyển đến nội dung chính</a>
@@ -65,7 +72,48 @@
             </div>
             <section class="section">
                 <div class="wrap narrow">
-                    <div id="account-view"></div>
+                    <div id="account-view">
+                        <div class="login-shell">
+                            <aside class="login-visual">
+                                <img src="%E1%BA%A2nh%20Hero%20sa%20b%C3%A0n%20ki%E1%BA%BFn%20tr%C3%BAc%20IN%203D%20TH%E1%BB%A6Y%20L%E1%BB%A2I.avif" alt="Mô hình sa bàn và máy in 3D minh họa">
+                                <div class="login-visual-copy">
+                                    <span class="login-brand"><img src="assets/tlu-brand.svg" alt="">3D THỦY LỢI</span>
+                                    <h2>Quản lý dự án 3D của bạn.</h2>
+                                    <p>Theo dõi yêu cầu thiết kế, báo giá và file mô hình trong cùng một tài khoản.</p>
+                                    <span class="login-visual-caption">Mô hình sa bàn 3D minh họa</span>
+                                </div>
+                            </aside>
+                            <div class="login-content">
+                                <div class="login-heading">
+                                    <h1>Đăng nhập</h1>
+                                    <p>Chọn loại tài khoản để tiếp tục.</p>
+                                </div>
+                                <div class="login-switch" aria-label="Chọn loại tài khoản">
+                                    <a class="account-role active" href="tai-khoan.html?mode=member" aria-current="true"><span class="role-icon"><svg viewBox="0 0 24 24" aria-hidden="true">
+                                                <circle cx="12" cy="8" r="3.5"/>
+                                                <path d="M5 20a7 7 0 0 1 14 0"/>
+                                            </svg></span><strong>Khách hàng</strong></a><a class="account-role" href="tai-khoan.html?mode=admin" aria-current="false"><span class="role-icon"><svg viewBox="0 0 24 24" aria-hidden="true">
+                                                <path d="M12 3 4.5 6v5c0 4.5 2.9 7.8 7.5 10 4.6-2.2 7.5-5.5 7.5-10V6L12 3Z"/>
+                                                <path d="m9 12 2 2 4-4"/>
+                                            </svg></span><strong>Quản trị viên</strong></a>
+                                </div>
+                                <div class="login-context">
+                                    <strong>Tài khoản khách hàng</strong>
+                                    <p>Gửi yêu cầu, đặt mua file 3D và theo dõi tiến độ.</p>
+                                </div>
+                                <div class="account-form login-form-area">
+                                    <div class="login-demo-note">
+                                        <div>
+                                            <strong>Đăng nhập tài khoản</strong>Chọn vai trò và mở trang trong chế độ xem thử để sử dụng chức năng tài khoản.
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="login-foot">
+                                    <a href="index.html">← Về trang chủ</a><a href="bao-mat.html">Chính sách bảo mật</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </section>
         </main>

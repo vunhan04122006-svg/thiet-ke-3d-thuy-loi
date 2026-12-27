@@ -7,11 +7,14 @@
         <meta name="description" content="Thiết kế file sa bàn 3D kiến trúc, bất động sản và quy hoạch theo yêu cầu.">
         <meta name="theme-color" content="#10283d">
         <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="modern-site.css?v=2">
+        <link rel="stylesheet" href="chat.css?v=2">
         <link rel="stylesheet" href="fonts.css">
         <script defer src="config.js"></script>
         <script defer src="data.js"></script>
-        <script type="module" src="app.js"></script>
+        <script type="module" src="app.js?v=modern-chat-2"></script>
         <script defer src="nav-home.js"></script>
+        <link rel="stylesheet" href="https://rsms.me/inter/inter.css">
     </head>
     <body>
         <a class="skip" href="#main">Chuyển đến nội dung chính</a>
@@ -70,13 +73,16 @@
                         <h1>Thiết kế file sa bàn 3D</h1>
                         <p>Chuyển bản vẽ kiến trúc, quy hoạch thành mô hình số dễ quan sát để thuyết trình, trao đổi và chuẩn bị chế tác.</p>
                         <div class="actions">
-                            <a class="btn primary" href="#gui-yeu-cau">Gửi yêu cầu thiết kế →</a><a class="btn outline" href="kho-file.html?loai=free">Tải file mẫu</a>
+                            <a class="btn primary" href="#gui-yeu-cau">Gửi yêu cầu thiết kế &rarr;</a><a class="btn outline" href="kho-file.html">Xem kho file 3D</a>
                         </div>
                     </div>
-                    <img class="" src="assets/Banner-sa-ban-so.png" alt="Thiết kế file sa bàn 3D" loading="lazy">
+                    <video autoplay muted loop playsinline preload="metadata" poster="assets/Banner-sa-ban-so.png" aria-label="Video minh họa sa bàn 3D" style="display: block; background: #10283d;">
+                        <source src="assets/hero.mp4" type="video/mp4">
+                        <img src="assets/Banner-sa-ban-so.png" alt="Thiết kế file sa bàn 3D">
+                    </video>
                 </div>
             </section>
-            <section class="section ">
+            <section class="section">
                 <div class="wrap">
                     <div class="section-head">
                         <div>
@@ -90,7 +96,7 @@
                             <div class="card-body">
                                 <h3>Sa bàn khu đô thị</h3>
                                 <p>Quy hoạch không gian, công trình và cảnh quan.</p>
-                                <a class="textlink" href="#gui-yeu-cau">Tìm hiểu thêm →</a>
+                                <a class="textlink" href="#gui-yeu-cau">Tìm hiểu thêm &rarr;</a>
                             </div>
                         </article>
                         <article class="card">
@@ -98,7 +104,7 @@
                             <div class="card-body">
                                 <h3>Mô hình kiến trúc</h3>
                                 <p>Khối công trình, mặt dựng, chi tiết theo tỷ lệ.</p>
-                                <a class="textlink" href="#gui-yeu-cau">Tìm hiểu thêm →</a>
+                                <a class="textlink" href="#gui-yeu-cau">Tìm hiểu thêm &rarr;</a>
                             </div>
                         </article>
                         <article class="card">
@@ -106,119 +112,186 @@
                             <div class="card-body">
                                 <h3>Sa bàn kỹ thuật</h3>
                                 <p>Tổng thể hạ tầng và công trình công nghiệp.</p>
-                                <a class="textlink" href="#gui-yeu-cau">Tìm hiểu thêm →</a>
+                                <a class="textlink" href="#gui-yeu-cau">Tìm hiểu thêm &rarr;</a>
                             </div>
                         </article>
                     </div>
-                </div>
-            </section>
-            <section class="section ">
-                <div class="wrap">
-                    <div class="section-head">
-                        <div>
-                            <h2>Gói thiết kế tham khảo</h2>
-                            <p>Chi phí xác nhận sau khi đánh giá hồ sơ, không phải báo giá cố định.</p>
-                        </div>
-                    </div>
-                    <div class="grid three">
-                        <article class="info-card">
-                            <span class="step-no">01</span>
-                            <h3>Concept</h3>
-                            <p>Mô hình khối, phương án bố cục và hình thái.</p>
-                        </article>
-                        <article class="info-card">
-                            <span class="step-no">02</span>
-                            <h3>Kiến trúc & cảnh quan</h3>
-                            <p>Dựng chi tiết công trình, cây xanh, đường nội khu.</p>
-                        </article>
-                        <article class="info-card">
-                            <span class="step-no">03</span>
-                            <h3>Trình diễn nâng cao</h3>
-                            <p>Bổ sung vật liệu và thành phần trình diễn theo brief.</p>
-                        </article>
-                    </div>
-                </div>
-            </section>
-            <section class="section ">
-                <div class="wrap">
-                    <div class="section-head">
-                        <div>
-                            <h2>Quy trình bàn giao</h2>
-                            <p></p>
-                        </div>
-                    </div>
-                    <ol class="steps">
-                        <li>
-                            <span>1</span>
-                            <h3>Tiếp nhận</h3>
-                            <p>Bản vẽ, tỷ lệ, phạm vi và deadline.</p>
-                        </li>
-                        <li>
-                            <span>2</span>
-                            <h3>Duyệt brief</h3>
-                            <p>Thống nhất định dạng và báo giá.</p>
-                        </li>
-                        <li>
-                            <span>3</span>
-                            <h3>Dựng & rà soát</h3>
-                            <p>Gửi bản xem trước để phản hồi.</p>
-                        </li>
-                        <li>
-                            <span>4</span>
-                            <h3>Bàn giao file</h3>
-                            <p>Định dạng thống nhất và điều khoản sử dụng.</p>
-                        </li>
-                    </ol>
                 </div>
             </section>
             <div class="wrap privacy-wrap">
                 <div class="privacy-block">
                     <div>
                         <span class="eyebrow">BẢO MẬT THIẾT KẾ</span>
-                        <h2>File của bạn — quyền kiểm soát của bạn</h2>
+                        <h2>File của bạn &#8212; quyền kiểm soát của bạn</h2>
                         <p>Không công khai hoặc sử dụng lại thiết kế của khách hàng khi chưa được phép. Phạm vi truy cập, lưu giữ và bàn giao được thống nhất trước khi thực hiện.</p>
-                        <a class="textlink" href="bao-mat.html">Xem chính sách bảo mật →</a>
+                        <a class="textlink" href="bao-mat.html">Xem chính sách bảo mật &rarr;</a>
                     </div>
-                    <div class="privacy-points">
-                        <span>✓ Giới hạn quyền truy cập</span><span>✓ Tệp bàn giao có kiểm soát</span><span>✓ Bảo mật theo thỏa thuận</span><span>✓ Không tự ý chia sẻ file</span>
+                    <div class="privacy-points pinegrow-ui-helper-relative">
+                        <span>&nbsp;Giới hạn quyền truy cập</span><span>Tệp bàn giao có kiểm soát</span><span>&nbsp;Bảo mật theo thỏa thuận</span><span>&nbsp;Không tự ý chia sẻ file</span>
                     </div>
                 </div>
             </div>
-            <section class="section ">
-                <div class="wrap">
-                    <div class="section-head">
-                        <div>
-                            <h2>Câu hỏi thường gặp</h2>
-                            <p></p>
-                        </div>
-                    </div>
-                    <div class="faq">
-                        <details>
-                            <summary>Nhận những định dạng nào?</summary>
-                            <p>Tùy dự án, có thể tiếp nhận tài liệu PDF, DWG xuất dạng phù hợp và file mô hình. Thống nhất định dạng đầu ra sau khi kiểm tra.</p>
-                        </details>
-                        <details>
-                            <summary>File có thể in ngay không?</summary>
-                            <p>Cần kiểm tra kỹ thuật, kích thước và vật liệu trước khi in.</p>
-                        </details>
-                        <details>
-                            <summary>File có được bảo mật không?</summary>
-                            <p>Nhóm chỉ sử dụng dữ liệu để xử lý yêu cầu, theo quyền truy cập và thỏa thuận đã thống nhất.</p>
-                        </details>
+            <section class="model-delivery" aria-labelledby="model-delivery-title">
+                <div class="wrap model-delivery-layout">
+                    <img src="assets/Sa-ban-doanh-nghiep.png" alt="Mô hình sa bàn kiến trúc dành cho doanh nghiệp" loading="lazy">
+                    <div>
+                        <p class="model-kicker">Sản phẩm bàn giao</p>
+                        <h2 id="model-delivery-title">Doanh nghiệp nhận gì?</h2>
+                        <p>Bộ file hoàn chỉnh, sẵn sàng cho trình bày, in ấn hoặc phát triển tiếp theo phạm vi dự án.</p>
+                        <ul>
+                            <li>
+                                <span aria-hidden="true">1</span>
+                                <div>
+                                    <strong>File mô hình 3D chính</strong>
+                                    <p>Cấu trúc công trình và cảnh quan theo phạm vi đã duyệt.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <span aria-hidden="true">2</span>
+                                <div>
+                                    <strong>Định dạng tương thích</strong>
+                                    <p>Định dạng bàn giao được thống nhất theo phần mềm và mục đích sử dụng.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <span aria-hidden="true">3</span>
+                                <div>
+                                    <strong>File đã rà soát</strong>
+                                    <p>Kiểm tra tỷ lệ, chi tiết và khả năng mở file trước khi bàn giao.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <span aria-hidden="true">4</span>
+                                <div>
+                                    <strong>Ảnh xem trước và lưu ý</strong>
+                                    <p>Ảnh phối cảnh và hướng dẫn sử dụng theo phạm vi dự án.</p>
+                                </div>
+                            </li>
+                        </ul>
+                        <small>Định dạng và khả năng chỉnh sửa được xác nhận khi duyệt báo giá.</small>
                     </div>
                 </div>
             </section>
-            <section class="section tinted" id="gui-yeu-cau">
-                <div class="wrap narrow">
-                    <form class="form panel" data-lead="sa-ban">
-                        <h2>Gửi yêu cầu thiết kế sa bàn</h2>
+            <section class="model-plans" aria-labelledby="model-plans-title">
+                <div class="wrap">
+                    <p class="model-kicker">Phạm vi thiết kế</p>
+                    <div class="model-plans-heading">
+                        <h2 id="model-plans-title">Chọn mức độ chi tiết phù hợp dự án</h2>
+                        <p>Mỗi mức phục vụ một mục đích khác nhau, từ nghiên cứu phương án đến hồ sơ giới thiệu và thuyết trình.</p>
+                    </div>
+                    <div class="model-plans-grid">
+                        <article>
+                            <span aria-hidden="true">01</span>
+                            <h3>Dựng khối</h3>
+                            <p>Dùng để nghiên cứu phương án sơ bộ.</p>
+                            <ul>
+                                <li>Mặt bằng và khối công trình</li>
+                                <li>Tỷ lệ, kích thước chính</li>
+                                <li>Màu và vật liệu đơn giản</li>
+                            </ul>
+                            <a href="#gui-yeu-cau" class="btn secondary" aria-label="Yêu cầu báo giá: Dựng khối">Yêu cầu báo giá</a>
+                        </article>
+                        <article class="model-plan-featured">
+                            <span aria-hidden="true">02</span>
+                            <h3>Chi tiết tiêu chuẩn</h3>
+                            <p>Dùng để thể hiện rõ kiến trúc công trình và cảnh quan.</p>
+                            <ul>
+                                <li>Chi tiết mặt đứng, mái, cửa</li>
+                                <li>Đường nội bộ và cảnh quan</li>
+                                <li>Vật liệu và hình ảnh xem trước</li>
+                            </ul>
+                            <a href="#gui-yeu-cau" class="btn primary" aria-label="Yêu cầu báo giá: Chi tiết tiêu chuẩn">Yêu cầu báo giá</a>
+                        </article>
+                        <article>
+                            <span aria-hidden="true">03</span>
+                            <h3>Trực quan nâng cao</h3>
+                            <p>Dùng cho hồ sơ giới thiệu và thuyết trình.</p>
+                            <ul>
+                                <li>Chi tiết theo phạm vi mở rộng</li>
+                                <li>Vật liệu, ánh sáng theo yêu cầu</li>
+                                <li>Góc phối cảnh theo thỏa thuận</li>
+                            </ul>
+                            <a href="#gui-yeu-cau" class="btn secondary" aria-label="Yêu cầu báo giá: Trực quan nâng cao">Yêu cầu báo giá</a>
+                        </article>
+                    </div>
+                </div>
+            </section>
+            <section class="model-process" aria-labelledby="model-process-title">
+                <div class="wrap">
+                    <p class="model-kicker">Quy trình thực hiện</p>
+                    <h2 id="model-process-title">Từ hồ sơ đến file sa bàn</h2>
+                    <ol>
+                        <li>
+                            <span aria-hidden="true">01</span>
+                            <h3>Gửi hồ sơ</h3>
+                            <p>Bản vẽ, mục đích, phạm vi và thời hạn mong muốn.</p>
+                        </li>
+                        <li>
+                            <span aria-hidden="true">02</span>
+                            <h3>Chốt phương án</h3>
+                            <p>Kiểm tra hồ sơ, thống nhất định dạng và báo giá.</p>
+                        </li>
+                        <li>
+                            <span aria-hidden="true">03</span>
+                            <h3>Dựng mô hình</h3>
+                            <p>Dựng hình và gửi bản xem trước để khách hàng duyệt.</p>
+                        </li>
+                        <li>
+                            <span aria-hidden="true">04</span>
+                            <h3>Bàn giao file</h3>
+                            <p>Chỉnh sửa theo thỏa thuận, kiểm tra và gửi file.</p>
+                        </li>
+                    </ol>
+                    <small>Thời gian và phạm vi được xác nhận khi chốt báo giá.</small>
+                </div>
+            </section>
+            <section class="section tinted model-quote" id="gui-yeu-cau" aria-labelledby="model-quote-title">
+                <div class="wrap model-quote-layout">
+                    <div class="model-quote-intro">
+                        <p class="model-kicker">Gửi yêu cầu thiết kế</p>
+                        <h2 id="model-quote-title">Nhận báo giá<br>sa bàn 3D</h2>
+                        <p>Để báo giá sát nhu cầu, hãy gửi những thông tin bạn đã có. Chúng tôi sẽ trao đổi về phạm vi và định dạng file trước khi thực hiện.</p>
+                        <h3>Hồ sơ nên chuẩn bị</h3>
+                        <ul>
+                            <li>
+                                <strong>Mặt bằng, mặt đứng, mặt cắt</strong><span>Bản vẽ PDF, DWG hoặc hình ảnh phác thảo.</span>
+                            </li>
+                            <li>
+                                <strong>Kích thước và phạm vi mô hình</strong><span>Tỷ lệ, khu vực cần dựng và mục đích trình bày.</span>
+                            </li>
+                            <li>
+                                <strong>Ảnh tham khảo và vật liệu</strong><span>Hình ảnh thực tế hoặc phong cách mong muốn.</span>
+                            </li>
+                        </ul>
+                        <div class="model-quote-note">
+                            <strong>Muốn xem trước một file mẫu?</strong><a class="textlink" href="kho-file.html#danh-muc">Xem kho file 3D &rarr;</a>
+                        </div>
+                    </div>
+                    <form class="form panel" data-lead="sa-ban" aria-labelledby="model-quote-title">
                         <p class="form-mode"></p>
                         <div class="grid two">
-                            <label class="field"><span>Họ và tên</span><input name="name" type="text" placeholder="Nguyễn Văn A" required maxlength="160"></label><label class="field"><span>Email</span><input name="email" type="email" placeholder="email@example.com" required maxlength="160"></label><label class="field"><span>Điện thoại (không bắt buộc)</span><input name="phone" type="tel" placeholder="Số điện thoại" maxlength="160"></label><label class="field"><span>Tên doanh nghiệp</span><input name="organization" type="text" placeholder="Công ty / đơn vị" required maxlength="160"></label><label class="field"><span>Tỷ lệ dự kiến</span><input name="scale" type="text" placeholder="Ví dụ 1:200" maxlength="160"></label><label class="field"><span>Link hồ sơ (nếu có)</span><input name="file_url" type="url" placeholder="https://..." maxlength="160"></label>
+                            <label class="field"><span>Họ và tên</span><input name="name" type="text" autocomplete="name" required="" maxlength="160" placeholder="Nguyễn Văn A"></label>
+                            <label class="field"><span>Tên doanh nghiệp</span><input name="organization" type="text" autocomplete="organization" required="" maxlength="160" placeholder="Công ty / đơn vị"></label>
                         </div>
-                        <label class="field"><span>Nội dung yêu cầu</span><textarea name="message" rows="5" required maxlength="2000" placeholder="Mô tả nhu cầu, quy mô, thời hạn và thông tin cần tư vấn..."></textarea></label><label class="check"><input type="checkbox" name="consent" required> Tôi đồng ý cho nhóm sử dụng thông tin để phản hồi yêu cầu theo <a href="bao-mat.html">chính sách bảo mật</a>.</label><button class="btn primary" type="submit">Gửi yêu cầu →</button>
+                        <label class="field"><span>Email</span><input name="email" type="email" autocomplete="email" required="" maxlength="160" placeholder="email@example.com"></label>
+                        <label class="field"><span>Số điện thoại (không bắt buộc)</span><input name="phone" type="tel" autocomplete="tel" maxlength="160" placeholder="090 123 4567"></label>
+                        <label class="field"><span>Tỷ lệ dự kiến</span><input name="scale" type="text" maxlength="160" placeholder="Ví dụ: 1:200"></label>
+                        <label class="field"><span>Liên kết hồ sơ (nếu có)</span><input name="file_url" type="url" maxlength="160" placeholder="https://..."></label>
+                        <label class="field"><span>Nội dung yêu cầu</span><textarea name="message" rows="5" required="" maxlength="2000" placeholder="Mô tả nhu cầu, quy mô và thời hạn mong muốn..."></textarea></label>
+                        <label class="check"><input type="checkbox" name="consent" required=""> Tôi đồng ý cho nhóm sử dụng thông tin để phản hồi yêu cầu theo <a href="bao-mat.html">chính sách bảo mật</a>.</label>
+                        <button class="btn primary" type="submit">Gửi yêu cầu &rarr;</button>
                         <p class="status" role="status"></p>
                     </form>
+                </div>
+                <div class="wrap model-quote-thanks">
+                    <div>
+                        <span class="student-thanks-kicker">Đồng hành cùng doanh nghiệp</span>
+                        <h2>Cảm ơn bạn đã tin tưởng!</h2>
+                        <p>3D THỦY LỢI trân trọng cơ hội được đồng hành cùng doanh nghiệp trong dự án sa bàn 3D.</p>
+                        <div class="actions">
+                            <a class="btn primary" href="index.html">Về trang chủ</a><a class="btn secondary" href="kho-file.html">Khám phá kho mô hình &rarr;</a>
+                        </div>
+                    </div>
                 </div>
             </section>
         </main>

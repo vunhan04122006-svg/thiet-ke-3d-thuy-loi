@@ -7,11 +7,15 @@
         <meta name="description" content="Hướng dẫn file STL, OBJ, GLB, chuẩn bị in và thiết kế sa bàn.">
         <meta name="theme-color" content="#10283d">
         <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="modern-site.css?v=2">
+        <link rel="stylesheet" href="chat.css?v=2">
         <link rel="stylesheet" href="fonts.css">
         <script defer src="config.js"></script>
         <script defer src="data.js"></script>
-        <script type="module" src="app.js"></script>
+        <script type="module" src="app.js?v=modern-chat-2"></script>
         <script defer src="nav-home.js"></script>
+        <link rel="stylesheet" href="cms-v2.css">
+        <link rel="stylesheet" href="https://rsms.me/inter/inter.css">
     </head>
     <body>
         <a class="skip" href="#main">Chuyển đến nội dung chính</a>
@@ -82,7 +86,65 @@
                             <p></p>
                         </div>
                     </div>
-                    <div class="grid three" data-articles="Kiến thức 3D"></div>
+                    <div class="blog-filter">
+                        <label class="field">Tìm kiếm bài viết<input type="search" placeholder="Nhập từ khóa hoặc chủ đề…" aria-label="Tìm kiếm bài viết"></label><span class="muted" data-count>6 bài viết</span>
+                    </div>
+                    <div class="grid three" data-articles="Kiến thức 3D">
+                        <article class="card" data-static-article="uu-dai-sinh-vien">
+                            <a href="bai-viet/uu-dai-sinh-vien/index.html"><img src="assets/Banner-ho-tro-do-an.png" alt="Chương trình đồng hành cùng sinh viên" loading="lazy"></a>
+                            <div class="card-body">
+                                <div class="meta">Kiến thức 3D</div>
+                                <h3><a href="bai-viet/uu-dai-sinh-vien/index.html">Chương trình đồng hành cùng sinh viên</a></h3>
+                                <p>Ưu đãi dự kiến 30% cho dịch vụ in 3D đồ án và nghiên cứu khoa học.</p>
+                                <a href="bai-viet/uu-dai-sinh-vien/index.html" class="textlink">Đọc bài viết →</a>
+                            </div>
+                        </article>
+                        <article class="card" data-static-article="kho-file-moi">
+                            <a href="bai-viet/kho-file-moi/index.html"><img src="assets/Mau-khu-do-thi.png" alt="Giới thiệu kho file 3D miễn phí và trả phí" loading="lazy"></a>
+                            <div class="card-body">
+                                <div class="meta">Kiến thức 3D</div>
+                                <h3><a href="bai-viet/kho-file-moi/index.html">Giới thiệu kho file 3D miễn phí và trả phí</a></h3>
+                                <p>Khám phá những mẫu 3D dùng trong học tập và trình diễn.</p>
+                                <a href="bai-viet/kho-file-moi/index.html" class="textlink">Đọc bài viết →</a>
+                            </div>
+                        </article>
+                        <article class="card" data-static-article="dinh-dang-file">
+                            <a href="bai-viet/dinh-dang-file/index.html"><img src="assets/Dinh-dang-file-3D.png" alt="STL, OBJ và GLB khác nhau như thế nào?" loading="lazy"></a>
+                            <div class="card-body">
+                                <div class="meta">Kiến thức 3D</div>
+                                <h3><a href="bai-viet/dinh-dang-file/index.html">STL, OBJ và GLB khác nhau như thế nào?</a></h3>
+                                <p>Chọn định dạng phù hợp với mục đích thiết kế, trình diễn và in 3D.</p>
+                                <a href="bai-viet/dinh-dang-file/index.html" class="textlink">Đọc bài viết →</a>
+                            </div>
+                        </article>
+                        <article class="card" data-static-article="kiem-tra-file">
+                            <a href="bai-viet/kiem-tra-file/index.html"><img src="assets/Kiem-tra-file-truoc-khi-in.png" alt="5 bước kiểm tra file trước khi in 3D" loading="lazy"></a>
+                            <div class="card-body">
+                                <div class="meta">Kiến thức 3D</div>
+                                <h3><a href="bai-viet/kiem-tra-file/index.html">5 bước kiểm tra file trước khi in 3D</a></h3>
+                                <p>Tránh lỗi hình học, sai tỷ lệ và thiếu chi tiết trước khi gửi file.</p>
+                                <a href="bai-viet/kiem-tra-file/index.html" class="textlink">Đọc bài viết →</a>
+                            </div>
+                        </article>
+                        <article class="card" data-static-article="ty-le-sa-ban">
+                            <a href="bai-viet/ty-le-sa-ban/index.html"><img src="assets/Ty-le-sa-ban.png" alt="Cách lựa chọn tỷ lệ sa bàn kiến trúc" loading="lazy"></a>
+                            <div class="card-body">
+                                <div class="meta">Kiến thức 3D</div>
+                                <h3><a href="bai-viet/ty-le-sa-ban/index.html">Cách lựa chọn tỷ lệ sa bàn kiến trúc</a></h3>
+                                <p>Tỷ lệ cần phù hợp với kích thước trưng bày và mục tiêu trình diễn.</p>
+                                <a href="bai-viet/ty-le-sa-ban/index.html" class="textlink">Đọc bài viết →</a>
+                            </div>
+                        </article>
+                        <article class="card" data-static-article="chuan-bi-do-an">
+                            <a href="bai-viet/chuan-bi-do-an/index.html"><img src="assets/Chuan-bi-do-an.png" alt="Chuẩn bị file 3D cho đồ án sinh viên" loading="lazy"></a>
+                            <div class="card-body">
+                                <div class="meta">Kiến thức 3D</div>
+                                <h3><a href="bai-viet/chuan-bi-do-an/index.html">Chuẩn bị file 3D cho đồ án sinh viên</a></h3>
+                                <p>Một checklist để sinh viên tự kiểm soát tiến độ và chất lượng file.</p>
+                                <a href="bai-viet/chuan-bi-do-an/index.html" class="textlink">Đọc bài viết →</a>
+                            </div>
+                        </article>
+                    </div>
                 </div>
             </section>
         </main>

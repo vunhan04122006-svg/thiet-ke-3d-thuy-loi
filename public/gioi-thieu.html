@@ -7,11 +7,14 @@
         <meta name="description" content="Tìm hiểu dự án sinh viên 3D THỦY LỢI và định hướng cung cấp sản phẩm số.">
         <meta name="theme-color" content="#10283d">
         <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="modern-site.css?v=2">
+        <link rel="stylesheet" href="chat.css?v=2">
         <link rel="stylesheet" href="fonts.css">
         <script defer src="config.js"></script>
         <script defer src="data.js"></script>
-        <script type="module" src="app.js"></script>
+        <script type="module" src="app.js?v=modern-chat-2"></script>
         <script defer src="nav-home.js"></script>
+        <link rel="stylesheet" href="https://rsms.me/inter/inter.css">
     </head>
     <body>
         <a class="skip" href="#main">Chuyển đến nội dung chính</a>
@@ -63,89 +66,149 @@
             <div class="wrap crumbs">
                 <a href="index.html">Trang chủ</a> / Giới thiệu
             </div>
-            <section class="subhero">
-                <div class="wrap split">
+            <section class="subhero" id="about-hero">
+                <div class="wrap split pinegrow-ui-helper-relative">
                     <div>
                         <span class="eyebrow">VỀ CHÚNG TÔI</span>
-                        <h1>Thiết kế 3D từ ý tưởng đến thực tế</h1>
+                        <h1>Thiết kế <span>File 3D</span><br>Từ ý tưởng đến thực tế</h1>
                         <p>3D THỦY LỢI là dự án học tập của nhóm sinh viên, tập trung thiết kế và cung cấp file mô hình 3D kỹ thuật số. Dịch vụ in là một lựa chọn bổ trợ.</p>
                         <div class="actions">
-                            <a class="btn primary" href="dich-vu.html">Khám phá dịch vụ →</a>
+                            <a class="btn primary" href="dich-vu.html">Khám phá dịch vụ &rarr;</a>
                         </div>
                     </div>
-                    <img class="" src="assets/studio.png" alt="Thiết kế 3D từ ý tưởng đến thực tế" loading="lazy">
+                    <div style="position: relative; min-width: 0;">
+                        <img src="assets/gioi-thieu-mo-hinh-kien-truc.jpg" alt="Mô hình kiến trúc 3D hiển thị trên màn hình thiết kế" width="3780" height="1751" fetchpriority="high" style="display: block; aspect-ratio: 3780 / 1751; height: auto;">
+                    </div>
                 </div>
             </section>
-            <section class="section ">
+            <section id="cau-chuyen-du-an" class="section" aria-labelledby="cau-chuyen-title">
                 <div class="wrap">
-                    <div class="section-head">
-                        <div>
-                            <h2>Ba nhóm khách hàng</h2>
-                            <p>Xây dựng giải pháp phù hợp nhu cầu thay vì một gói dùng chung.</p>
+                    <figure class="project-story-media">
+                        <img src="a4ced9_c0147dc6ca604ec49ae9d863ff75be8b~mv2.avif" alt="Mô hình kiến trúc 3D" loading="lazy" decoding="async"><img src="assets/tlu-catalog-logo.png" alt="" aria-hidden="true" width="570" height="592" loading="lazy" style="position: absolute; inset: clamp(10px, 2vw, 23px) auto auto clamp(10px, 2vw, 23px); z-index: 1; width: clamp(28px, 4vw, 48px); height: auto; object-fit: contain; pointer-events: none;">
+                        <figcaption>
+                            <span>Sản phẩm chính</span><strong>File 3D kỹ thuật số</strong>
+                        </figcaption>
+                    </figure>
+                    <div class="project-story-copy">
+                        <p class="project-story-kicker">Câu chuyện dự án</p>
+                        <h2 id="cau-chuyen-title">Chúng tôi là ai?</h2>
+                        <p>Chúng tôi tạo ra các file 3D kỹ thuật số và mô hình 3D, giúp ý tưởng kiến trúc và thiết kế trở nên trực quan, dễ hình dung hơn.</p>
+                        <p>Mỗi dự án được thực hiện tỉ mỉ, chú trọng vào chi tiết và chất lượng để mang lại kết quả phù hợp với nhu cầu của khách hàng.</p>
+                        <div class="project-story-values">
+                            <div>
+                                <h3>Sứ mệnh</h3>
+                                <p>Đưa công nghệ 3D đến gần hơn với mọi nhà thiết kế và người sáng tạo.</p>
+                            </div>
+                            <div>
+                                <h3>Tầm nhìn</h3>
+                                <p>Trở thành người bạn đồng hành tin cậy, giúp hiện thực hóa những ý tưởng bằng 3D.</p>
+                            </div>
                         </div>
-                    </div>
-                    <div class="grid three">
-                        <article class="card">
-                            <a href="sa-ban.html"><img class="" src="assets/Banner-sa-ban-so.png" alt="Sa bàn doanh nghiệp" loading="lazy"></a>
-                            <div class="card-body">
-                                <h3>Sa bàn doanh nghiệp</h3>
-                                <p>Dựng mô hình số từ bản vẽ kiến trúc, quy hoạch và dự án. Bàn giao file theo yêu cầu.</p>
-                                <a class="textlink" href="sa-ban.html">Tìm hiểu thêm →</a>
-                            </div>
-                        </article>
-                        <article class="card">
-                            <a href="do-an.html"><img class="" src="assets/Banner-ho-tro-do-an.png" alt="Hỗ trợ đồ án sinh viên" loading="lazy"></a>
-                            <div class="card-body">
-                                <h3>Hỗ trợ đồ án sinh viên</h3>
-                                <p>Tư vấn, rà soát và hỗ trợ kỹ thuật dựng file; sinh viên tự chịu trách nhiệm học thuật.</p>
-                                <a class="textlink" href="do-an.html">Tìm hiểu thêm →</a>
-                            </div>
-                        </article>
-                        <article class="card">
-                            <a href="bao-gia.html"><img class="" src="assets/Banner-bao-gia-in-3D.png" alt="In 3D theo yêu cầu" loading="lazy"></a>
-                            <div class="card-body">
-                                <h3>In 3D theo yêu cầu</h3>
-                                <p>Đã có file? Gửi thông số để được tư vấn vật liệu, tỷ lệ và báo giá in.</p>
-                                <a class="textlink" href="bao-gia.html">Tìm hiểu thêm →</a>
-                            </div>
-                        </article>
                     </div>
                 </div>
             </section>
-            <section class="section ">
+            <section class="about-band about-audiences" aria-labelledby="about-audiences-title">
                 <div class="wrap">
-                    <div class="section-head">
-                        <div>
-                            <h2>Định hướng của dự án</h2>
-                            <p>Phát triển sản phẩm số và quy trình vận hành có thể đo lường.</p>
-                        </div>
+                    <h2 id="about-audiences-title">Khách hàng &amp; định hướng sản phẩm</h2>
+                    <div class="about-cards">
+                        <a href="sa-ban.html"><h3>Kiến trúc &#8211; Bất động sản &#8211; Xây dựng</h3><p>Sa bàn kiến trúc phục vụ trình bày dự án, thuyết phục chủ đầu tư và khách hàng.</p></a>
+                        <a href="do-an.html"><h3>Sinh viên ngành thiết kế</h3><p>Mô hình đồ án chính xác, đúng hạn, phù hợp ngân sách sinh viên.</p></a>
+                        <a href="bao-gia.html"><h3>Khách hàng cá nhân</h3><p>Sản phẩm cá nhân hóa, quà tặng, vật phẩm trưng bày mang dấu ấn riêng.</p></a>
                     </div>
-                    <div class="grid three">
-                        <article class="info-card">
-                            <span class="step-no">01</span>
-                            <h3>Sứ mệnh</h3>
-                            <p>Giúp doanh nghiệp và sinh viên chuyển ý tưởng thành mô hình số dễ quan sát.</p>
+                </div>
+            </section>
+            <section class="about-band about-values" aria-labelledby="about-values-title">
+                <div class="wrap">
+                    <p class="about-kicker">Nguyên tắc làm việc</p>
+                    <h2 id="about-values-title">Giá trị chúng tôi hướng tới</h2>
+                    <ul>
+                        <li>
+                            <span aria-hidden="true">&#9825;</span>
+                            <h3>Tận tâm</h3>
+                            <p>Lắng nghe và đồng hành cùng khách hàng trong từng bước.</p>
+                        </li>
+                        <li>
+                            <span aria-hidden="true">◎</span>
+                            <h3>Minh bạch</h3>
+                            <p>Trao đổi rõ ràng, trung thực về quy trình và chi phí.</p>
+                        </li>
+                        <li>
+                            <span aria-hidden="true">&#10003;</span>
+                            <h3>Chất lượng</h3>
+                            <p>Chú trọng từng chi tiết để mang lại kết quả đúng kỳ vọng.</p>
+                        </li>
+                        <li>
+                            <span aria-hidden="true">✧</span>
+                            <h3>Đổi mới</h3>
+                            <p>Không ngừng cải tiến để tìm ra giải pháp tốt hơn.</p>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+            <section class="about-band about-process" aria-labelledby="about-process-title">
+                <div class="wrap">
+                    <p class="about-kicker">Quy trình làm việc</p>
+                    <h2 id="about-process-title">Từ ý tưởng đến sản phẩm</h2>
+                    <ol>
+                        <li>
+                            <span aria-hidden="true">01</span>
+                            <h3>Gửi ý tưởng</h3>
+                            <p>Chia sẻ file thiết kế hoặc mô tả yêu cầu của bạn.</p>
+                        </li>
+                        <li>
+                            <span aria-hidden="true">02</span>
+                            <h3>Nhận báo giá</h3>
+                            <p>Nhóm tư vấn và gửi báo giá chi tiết để bạn xác nhận.</p>
+                        </li>
+                        <li>
+                            <span aria-hidden="true">03</span>
+                            <h3>Thực hiện</h3>
+                            <p>Tiến hành thiết kế hoặc sản xuất và kiểm tra chất lượng.</p>
+                        </li>
+                        <li>
+                            <span aria-hidden="true">04</span>
+                            <h3>Bàn giao</h3>
+                            <p>Bàn giao file hoặc mô hình theo thỏa thuận.</p>
+                        </li>
+                    </ol>
+                    <a class="about-quote-link" href="bao-gia.html">Gửi yêu cầu để nhận báo giá &rarr;</a>
+                </div>
+            </section>
+            <section class="about-band about-team" aria-labelledby="about-team-title">
+                <div class="wrap">
+                    <p class="about-kicker">Cách tổ chức nhóm</p>
+                    <h2 id="about-team-title">Ai phụ trách dự án?</h2>
+                    <p>Mỗi dự án được giao cho một nhóm nhỏ với vai trò rõ ràng, giúp bạn biết ai phụ trách ở từng giai đoạn.</p>
+                    <div class="about-cards">
+                        <article>
+                            <span aria-hidden="true">◎</span>
+                            <h3>Quản lý dự án</h3>
+                            <p>Điều phối tiến độ, ngân sách và làm đầu mối liên lạc chính với bạn.</p>
                         </article>
-                        <article class="info-card">
-                            <span class="step-no">02</span>
-                            <h3>Giá trị</h3>
-                            <p>Minh bạch phạm vi công việc, định dạng bàn giao và quyền sử dụng.</p>
+                        <article>
+                            <span aria-hidden="true">✎</span>
+                            <h3>Thiết kế</h3>
+                            <p>Biến ý tưởng thành bản vẽ và mô hình chi tiết, sẵn sàng để triển khai.</p>
                         </article>
-                        <article class="info-card">
-                            <span class="step-no">03</span>
-                            <h3>Mục tiêu</h3>
-                            <p>Tạo trải nghiệm trực quan, thuận tiện và cải tiến bằng dữ liệu thực tế.</p>
+                        <article>
+                            <span aria-hidden="true">⚙</span>
+                            <h3>Kỹ thuật sản xuất</h3>
+                            <p>Vận hành thiết bị, kiểm soát chất lượng và hoàn thiện sản phẩm cuối cùng.</p>
                         </article>
                     </div>
                 </div>
             </section>
-            <section class="cta">
-                <div class="wrap cta-inner">
+            <section class="about-band about-project-cta" aria-labelledby="about-project-cta-title">
+                <div class="wrap">
                     <div>
-                        <h2>Cùng phát triển ý tưởng của bạn</h2>
-                        <p>Trao đổi với nhóm về nhu cầu thiết kế.</p>
+                        <p class="about-kicker">Bắt đầu dự án của bạn</p>
+                        <h2 id="about-project-cta-title">Bạn đã có ý tưởng 3D?</h2>
+                        <p>Gửi bản vẽ hoặc file hiện có để được tư vấn hạng mục phù hợp.</p>
                     </div>
-                    <a class="btn primary" href="bao-gia.html">Gửi yêu cầu báo giá →</a>
+                    <div class="about-project-cta-links">
+                        <a class="btn primary" href="bao-gia.html">Nhận báo giá</a>
+                        <a class="textlink" href="kho-file.html#danh-muc">Tải file mẫu miễn phí <span aria-hidden="true">&rarr;</span></a>
+                    </div>
                 </div>
             </section>
         </main>

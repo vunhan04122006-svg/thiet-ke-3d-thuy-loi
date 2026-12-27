@@ -3,3 +3,5 @@ Allow: /
 Disallow: /quan-tri.html
 Disallow: /tai-khoan.html
 Disallow: /thanh-toan.html
+
+Sitemap: https://thiet-ke-3d-thuy-loi.pages.dev/sitemap.xml
