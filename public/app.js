@@ -63,8 +63,8 @@ function productCard(p){return `<article class="card product-card"><a href="${pr
 function articleCard(a){return `<article class="card"><a href="${articleUrl(a.id)}"><img src="assets/${esc(validImage(a.image))}" alt="${esc(a.title)}" loading="lazy"></a><div class="card-body"><div class="meta">${esc(a.type)}</div><h3><a href="${articleUrl(a.id)}">${esc(a.title)}</a></h3><p>${esc(a.excerpt)}</p><a href="${articleUrl(a.id)}" class="textlink">Đọc bài viết →</a></div></article>`;}
 function empty(text){return '<div class="empty"><p>'+esc(text)+'</p><a href="kho-file.html" class="btn secondary">Khám phá kho file</a></div>';}
 function renderLists(){
- $$('[data-products]').forEach(el=>{let t=el.dataset.products,p=products.filter(x=>x.active!==false);p=t==='free'?p.filter(x=>!x.price):t==='paid'?p.filter(x=>x.price):p.filter(x=>x.id!==query.get('id'));el.innerHTML=p.slice(0,3).map(productCard).join('')||empty('Chưa có sản phẩm.');});
- $$('[data-articles]').forEach(el=>{let t=el.dataset.articles,a=t==='latest'?articles.filter(x=>x.published!==false).slice(0,3):articles.filter(x=>x.published!==false&&x.type===t);el.innerHTML=a.map(articleCard).join('')||'<p>Chưa có bài viết.</p>';});
+ $$('[data-products]').forEach(el=>{let t=el.dataset.products,p=products.filter(x=>x.active!==false);p=t==='free'?p.filter(x=>!x.price):t==='paid'?p.filter(x=>x.price):p.filter(x=>x.id!==query.get('id'));el.innerHTML=p.slice(0,el.closest('.free-files-showcase')?8:3).map(productCard).join('')||empty('Chưa có sản phẩm.');});
+ $$('[data-articles]').forEach(el=>{let t=el.dataset.articles,a=t==='latest'?articles.filter(x=>x.published!==false).slice(0,el.dataset.showAll==='true'?undefined:3):articles.filter(x=>x.published!==false&&x.type===t);el.innerHTML=a.map(articleCard).join('')||'<p>Chưa có bài viết.</p>';});
 }
 function add(id){
  const p=products.find(x=>x.id===id&&x.price>0&&x.active!==false);if(!p)return;
@@ -86,7 +86,7 @@ function renderProduct(){
  el.innerHTML=`<div class="product-detail"><img class="product-image" src="assets/${esc(validImage(p.image))}" alt="${esc(p.name)}"><div class="product-info"><span class="eyebrow" style="color:#b75910">${esc(p.category)} · SẢN PHẨM SỐ</span><h1>${esc(p.name)}</h1><div class="price">${p.price?fmt(p.price):'Miễn phí'}</div><p>${esc(p.description)}</p><dl><dt>Định dạng</dt><dd>${esc(p.format)}</dd><dt>Giấy phép</dt><dd>${esc(p.license)}</dd><dt>Bàn giao</dt><dd>File kỹ thuật số — không bao gồm sản phẩm vật lý.</dd></dl><div class="actions">${p.price?`<button class="btn primary" data-add="${esc(p.id)}">Thêm vào giỏ hàng</button><button class="btn secondary" data-buy="${esc(p.id)}">Đặt mua file</button>`:safeFree(p.file)?`<a class="btn primary" data-download="${esc(p.id)}" href="${esc(p.file)}" download>Tải file miễn phí ↓</a>`:'<p>File đang cập nhật.</p>'}<a href="dieu-khoan.html" class="textlink">Điều khoản sử dụng</a></div><p class="muted" style="margin-top:17px">Kiểm tra đơn vị, tỷ lệ và lưới hình học trước khi in; không dùng như hồ sơ xây dựng.</p></div></div>`;
  event('view_item',{currency:'VND',value:p.price,items:[itemEvent(p)]});
 }
-function renderArticle(){const el=$('#article-detail');if(!el)return;const a=articles.find(x=>x.id===query.get('id')&&x.published!==false);if(!a){el.innerHTML='<h1>Không tìm thấy bài viết</h1><a href="tin-tuc.html" class="btn secondary">Về Tin tức</a>';return;}document.title=a.title+' | 3D THỦY LỢI';el.innerHTML=`<span class="eyebrow" style="color:#b75910">${esc(a.type)}</span><h1>${esc(a.title)}</h1><p>${esc(a.excerpt)}</p><img src="assets/${esc(validImage(a.image))}" alt="${esc(a.title)}">${a.body.map(t=>'<p>'+esc(t)+'</p>').join('')}<div class="actions"><a href="kho-file.html" class="btn primary">Khám phá kho file</a><a href="bao-gia.html" class="btn secondary">Gửi yêu cầu</a></div>`;}
+function renderArticle(){const el=$('#article-detail');if(!el)return;if(!query.get('id')&&el.querySelector('[data-article-drafts]'))return;const a=articles.find(x=>x.id===query.get('id')&&x.published!==false);if(!a){el.innerHTML='<h1>Không tìm thấy bài viết</h1><a href="tin-tuc.html" class="btn secondary">Về Tin tức</a>';return;}document.title=a.title+' | 3D THỦY LỢI';el.innerHTML=`<span class="eyebrow" style="color:#b75910">${esc(a.type)}</span><h1>${esc(a.title)}</h1><p>${esc(a.excerpt)}</p><img src="assets/${esc(validImage(a.image))}" alt="${esc(a.title)}">${a.body.map(t=>'<p>'+esc(t)+'</p>').join('')}<div class="actions"><a href="kho-file.html" class="btn primary">Khám phá kho file</a><a href="bao-gia.html" class="btn secondary">Gửi yêu cầu</a></div>`;}
 function selected(){return cart().map(id=>products.find(x=>x.id===id&&x.price>0&&x.active!==false)).filter(Boolean);}
 function renderCart(){
  const el=$('#cart-view');if(!el)return;const list=selected(),total=list.reduce((s,p)=>s+p.price,0);
@@ -197,4 +197,14 @@ document.addEventListener('click',e=>{
  const a=e.target.closest('[data-add],[data-buy],[data-remove],[data-download],[data-paid-download]');if(!a)return;
  if(a.dataset.add)add(a.dataset.add);else if(a.dataset.buy){add(a.dataset.buy);location.href='thanh-toan.html';}else if(a.dataset.remove)remove(a.dataset.remove);else if(a.dataset.download){const p=products.find(x=>x.id===a.dataset.download);if(p)event('tlu_file_download',{file_name:p.id,file_extension:p.file.split('.').pop(),file_type:'free'});}else if(a.dataset.paidDownload)downloadPaid(a.dataset.paidDownload);
 });
-setupNav();setupConsent();await connect();renderLists();renderCatalog();renderProduct();renderArticle();renderCart();renderCheckout();setupForms();await renderAccount();await renderAdmin();
+const allArticlesButton=$('#show-all-articles');
+if(allArticlesButton)allArticlesButton.addEventListener('click',()=>{
+ const list=$('#home-articles');if(!list)return;
+ const expanded=allArticlesButton.getAttribute('aria-expanded')==='true';
+ list.dataset.showAll=String(!expanded);
+ allArticlesButton.setAttribute('aria-expanded',String(!expanded));
+ allArticlesButton.textContent=expanded?'Xem tất cả bài viết →':'Thu gọn bài viết ↑';
+ const visible=articles.filter(x=>x.published!==false).slice(0,expanded?3:undefined);
+ list.innerHTML=visible.map(articleCard).join('')||'<p>Chưa có bài viết.</p>';
+});
+setupNav();setupConsent();await connect();window.TLU_RUNTIME_DATA={products,articles,user,profile};window.dispatchEvent(new Event('tlu:data-ready'));renderLists();renderCatalog();renderProduct();renderArticle();renderCart();renderCheckout();setupForms();await renderAccount();await renderAdmin();
